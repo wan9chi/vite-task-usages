@@ -11,11 +11,16 @@
       <header class="topbar">
         <div class="title-group">
           <h1 class="heading">Vite Task Adoption in Vite+ Projects</h1>
+          <p class="subtitle">
+            Data collected from Vite+ projects (<span id="subtitle-date"></span>)
+            <span class="subtitle-sep" aria-hidden="true">·</span>
+            <a class="subtitle-link" id="subtitle-methodology" href="#" target="_blank" rel="noopener noreferrer">METHODOLOGY.md</a>
+          </p>
         </div>
         <div class="topbar-actions">
-          <div class="segmented" role="tablist" aria-label="Package scope">
+          <div class="segmented" role="tablist" aria-label="Repository scope">
             <button class="seg-btn active" role="tab" aria-selected="true" data-scope="all">
-              All Packages
+              All Repos
             </button>
             <button class="seg-btn" role="tab" aria-selected="false" data-scope="monorepos">
               Monorepos
@@ -73,7 +78,7 @@
 
       <section class="kpi-row" aria-label="Summary metrics">
         <div class="card kpi">
-          <div class="kpi-label">Repos in Scope</div>
+          <div class="kpi-label" id="kpi-n-label">All Repos</div>
           <div class="kpi-val" id="kpi-n">—</div>
         </div>
         <div class="card kpi">
@@ -96,19 +101,6 @@
         </div>
         <ul class="repos-list" id="repos-list"></ul>
       </section>
-
-      <footer class="footer">
-        <div class="footer-note">
-          <span id="footer-snapshot"></span>
-          <span class="footer-sep">·</span>
-          <span><span id="footer-total"></span> OSS repos with <code>vite-plus</code> dependencies</span>
-        </div>
-        <div class="footer-links">
-          <a class="footer-pill" id="footer-methodology" href="#" target="_blank" rel="noopener noreferrer">
-            Methodology ↗
-          </a>
-        </div>
-      </footer>
     </main>
 
     <script type="module" src="/src/main.ts"></script>

@@ -233,7 +233,7 @@ export function deriveRenderData(data: SampledReposData, links: DeriveLinks = {}
     repoUrl,
     methodologyUrl,
     scopes: {
-      all: buildScope("all", "All Packages", deduped),
+      all: buildScope("all", "All Repos", deduped),
       monorepos: buildScope("monorepos", "Monorepos", monorepos),
       single: buildScope("single", "Single Packages", single),
     },

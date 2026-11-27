@@ -1,6 +1,6 @@
 # Methodology
 
-All percentages are shares of external open-source repositories that depend on `vite-plus`.
+This document explains how the dataset of external open-source repositories depending on `vite-plus` is collected and classified.
 
 ## Sampling
 

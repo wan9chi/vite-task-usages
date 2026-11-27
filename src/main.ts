@@ -38,6 +38,7 @@ const svg = document.getElementById("pie-svg") as unknown as SVGSVGElement;
 const stage = document.getElementById("pie-stage") as HTMLDivElement;
 const legendCol = document.getElementById("legend-col") as HTMLDivElement;
 const tooltip = document.getElementById("tooltip") as HTMLDivElement;
+const kpiNLabel = document.getElementById("kpi-n-label") as HTMLDivElement;
 const kpiN = document.getElementById("kpi-n") as HTMLDivElement;
 const kpiAny = document.getElementById("kpi-any") as HTMLDivElement;
 const kpiCache = document.getElementById("kpi-cache") as HTMLDivElement;
@@ -45,10 +46,9 @@ const reposSwatch = document.getElementById("repos-swatch") as HTMLSpanElement;
 const reposTitle = document.getElementById("repos-title") as HTMLHeadingElement;
 const reposMeta = document.getElementById("repos-meta") as HTMLSpanElement;
 const reposList = document.getElementById("repos-list") as HTMLUListElement;
-const footerSnapshot = document.getElementById("footer-snapshot") as HTMLSpanElement;
-const footerTotal = document.getElementById("footer-total") as HTMLSpanElement;
+const subtitleDate = document.getElementById("subtitle-date") as HTMLSpanElement;
 const headerRepo = document.getElementById("header-repo") as HTMLAnchorElement;
-const footerMethodology = document.getElementById("footer-methodology") as HTMLAnchorElement;
+const subtitleMethodology = document.getElementById("subtitle-methodology") as HTMLAnchorElement;
 const themeToggle = document.getElementById("theme-toggle") as HTMLButtonElement;
 
 let currentScopeKey: ScopeKey = "all";
@@ -269,6 +269,7 @@ function renderTopRepos(scope: ScopeRenderData): void {
 }
 
 function renderLegendAndKpis(scope: ScopeRenderData): void {
+  kpiNLabel.textContent = scope.label;
   kpiN.textContent = scope.n.toLocaleString();
   kpiAny.textContent = `${scope.anyViteTask.pct.toFixed(1)}%`;
   kpiCache.textContent = `${scope.taskCachingOn.pct.toFixed(1)}%`;
@@ -365,12 +366,10 @@ themeToggle.addEventListener("click", () => {
   root.dataset.theme = isCurrentlyDark ? "light" : "dark";
 });
 
-// Footer metadata & permalinks
-const snapshotDate = renderData.collectedAt.slice(0, 10);
-footerSnapshot.textContent = `Snapshot ${snapshotDate}`;
-footerTotal.textContent = renderData.deduplicatedCount.toLocaleString();
+// Header metadata & permalinks
+subtitleDate.textContent = renderData.collectedAt.slice(0, 10);
 headerRepo.href = renderData.repoUrl;
-footerMethodology.href = renderData.methodologyUrl;
+subtitleMethodology.href = renderData.methodologyUrl;
 
 // Initial render
 switchScope("all", false);
