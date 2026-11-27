@@ -133,15 +133,20 @@ async function ghApiJson<T>(endpoint: string, maxRetries = 8): Promise<T> {
       stderr.includes("429") ||
       stderr.toLowerCase().includes("rate limit")
     ) {
-      const rl = runGh(["api", "rate_limit", "--jq", ".resources.code_search"]);
       let wait = Math.min(120, 20 * (attempt + 1));
-      if (rl.status === 0) {
-        const info = JSON.parse(rl.stdout) as RateLimitInfo;
-        const rem = info.remaining ?? 0;
-        const reset = info.reset ?? 0;
-        const now = Math.floor(Date.now() / 1000);
-        if (rem === 0) {
-          wait = Math.max(5, Math.min(70, reset - now + 3));
+      const retryAfter = /try again in\s+(\d+(?:\.\d+)?)s/i.exec(stderr);
+      if (retryAfter) {
+        wait = Math.max(5, Math.min(120, Math.ceil(Number(retryAfter[1])) + 2));
+      } else {
+        const rl = runGh(["api", "rate_limit", "--jq", ".resources.code_search"]);
+        if (rl.status === 0) {
+          const info = JSON.parse(rl.stdout) as RateLimitInfo;
+          const rem = info.remaining ?? 0;
+          const reset = info.reset ?? 0;
+          const now = Math.floor(Date.now() / 1000);
+          if (rem === 0) {
+            wait = Math.max(5, Math.min(70, reset - now + 3));
+          }
         }
       }
       console.error(
