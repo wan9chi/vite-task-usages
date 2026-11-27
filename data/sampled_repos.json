@@ -1,0 +1,6386 @@
+{
+  "collected_at": "2026-11-27T07:36:59Z",
+  "repos": [
+    {
+      "repo": "0-sayed/sirawise",
+      "commit": "61cf5bf46f3d6923ace5500cad8a84e6abffc8c2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "14f0b9befb7c"
+    },
+    {
+      "repo": "0RIM0/gist-resources",
+      "commit": "db10d08cbddb9df5ed6d0ac3b5dee32de18ea9cc",
+      "stars": 0,
+      "signals": [
+        "run_config"
+      ]
+    },
+    {
+      "repo": "2234839/silkpulse",
+      "commit": "bb85de2e741da85433d68937d72a88b9225dc00b",
+      "stars": 253,
+      "monorepo": true,
+      "script_hash": "21b0995558dc",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "2234839/TsFullStack",
+      "commit": "7c0ce0bfc406d899ce61923071d7b14e6961c90d",
+      "stars": 142,
+      "monorepo": true,
+      "script_hash": "e333409ef7a1"
+    },
+    {
+      "repo": "851-labs/tokenmaxxing",
+      "commit": "7889122748423aafc32fe4e22951713f2824ad11",
+      "stars": 98,
+      "monorepo": true,
+      "script_hash": "b0fc8e682a26",
+      "signals": [
+        "advanced_cli",
+        "cache_cli"
+      ]
+    },
+    {
+      "repo": "aarongut/ski",
+      "commit": "2fd28f1ac16681fd4cc910f24eab0bcbbfa2e9a2",
+      "stars": 0,
+      "script_hash": "24a9d658124a"
+    },
+    {
+      "repo": "Abdullah0AA/aa-stack",
+      "commit": "efd434f83ef3721e55be56184e97858bff71bcf6",
+      "stars": 0,
+      "script_hash": "a6747515b73a",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "Absterrg0/circe",
+      "commit": "c2114e410094aa4507e6990a9e6e5ad9aab3b608",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "29f7b11e7d85",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Absterrg0/Kurambit",
+      "commit": "43c492fc8e9ac8c517f60f82df4976907c45471f",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "a1e9abe0b9d1",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "AcelisWeaven/arrow-hero",
+      "commit": "4f07589f4606cd12f0449b45b41e7442949c00d6",
+      "stars": 234
+    },
+    {
+      "repo": "adeze/raindrop-mcp",
+      "commit": "900bf8bfc83a2ebc097eb813a167b8f13f8e5197",
+      "stars": 191,
+      "monorepo": true,
+      "script_hash": "c9dccbe7dbaa"
+    },
+    {
+      "repo": "adityamiskin/portfolio",
+      "commit": "f92fb2969a650610064084a7dd9efa832a51a153",
+      "stars": 0,
+      "script_hash": "955f470b2266",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "AFK-surf/monoid",
+      "commit": "6e02376dcd308c6171206852d44196f47055a443",
+      "stars": 65,
+      "monorepo": true,
+      "script_hash": "2d2c2e42af39"
+    },
+    {
+      "repo": "aflatter/personal-dashboard",
+      "commit": "8ad18b5721d1b0a4d9565f4203646e7f9dda8e2d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "0954906f6aa8",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "agritheory/stonecrop",
+      "commit": "b3842f478ab281980c909709a42f9e96552df900",
+      "stars": 14,
+      "monorepo": true,
+      "script_hash": "12dc98e9a599",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "agustinusnathaniel/vite-react-chakra-starter",
+      "commit": "54e6b4bb0d84c1c915ddeed41ca091599bcb046e",
+      "stars": 122,
+      "script_hash": "b5b9b4b35c53"
+    },
+    {
+      "repo": "agustinusnathaniel/vite-react-tailwind-starter",
+      "commit": "4473b5bc7774075d20e72004b6296f05d1a51fa3",
+      "stars": 86,
+      "script_hash": "f1c65c79e7a0"
+    },
+    {
+      "repo": "aidenybai/cnfast",
+      "commit": "51f205baec49958d59a8b9793a32b14712b9da24",
+      "stars": 1176,
+      "monorepo": true,
+      "script_hash": "e33717d39aad",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "aidenybai/tailwind-stylex",
+      "commit": "c38bcbdae405ad1371753b916b3fbe6204b56e64",
+      "stars": 100,
+      "monorepo": true,
+      "script_hash": "c941a0d5f9ae",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "aidenybai/tla-ts",
+      "commit": "823b3d6a5fbbf105ebc88e3449bd58a7647d4535",
+      "stars": 293,
+      "monorepo": true,
+      "script_hash": "a229c010af77",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "aidenzepp/effect-openapi-cli-generator",
+      "commit": "bce6155ca5f0ac3a8183e77887f9b8437e3797b6",
+      "stars": 1,
+      "script_hash": "324516773e76"
+    },
+    {
+      "repo": "airtoxin/gang-poker-solo-poc",
+      "commit": "b53b4d67b1e9b0dd8bcaf70b370c17fd87d9b0cc",
+      "stars": 0,
+      "script_hash": "040bc14068ae"
+    },
+    {
+      "repo": "akirarika/milkio",
+      "commit": "9a810ca7a5f3bccf62ba8fca0fe889a2e24ade37",
+      "stars": 404,
+      "monorepo": true,
+      "script_hash": "da7fac266aea"
+    },
+    {
+      "repo": "akiver/cs-demo-manager",
+      "commit": "f66d23f24795bfc554cbfdd47e98811f24ec722b",
+      "stars": 2042,
+      "monorepo": true,
+      "script_hash": "10a7d75a48ad",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "aletheics/zeno",
+      "commit": "0f25cf0f1c0a83a2133eaa3936292c26690475a1",
+      "stars": 88,
+      "monorepo": true,
+      "script_hash": "533f741be625",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "AlexanderHott/resultts",
+      "commit": "ea701541d10416084d079b8b492dfc986166a761",
+      "stars": 0,
+      "script_hash": "5271d787b83b",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "alineacms/alinea",
+      "commit": "2599b3bb3144fbc9428622890b2ab7235204c4ed",
+      "stars": 855,
+      "monorepo": true,
+      "script_hash": "93a79165fa9c"
+    },
+    {
+      "repo": "allure-framework/allure-js",
+      "commit": "e706d38001350373203f233207d4ec08ad2e19f0",
+      "stars": 283,
+      "monorepo": true,
+      "script_hash": "6f6173e273d6",
+      "signals": [
+        "cache_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "allure-framework/allure3",
+      "commit": "069ba8a7c5454775b72e52530b874e680a86d1db",
+      "stars": 469,
+      "monorepo": true,
+      "script_hash": "0cf0202145fe",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "alonshuld/BeetBite",
+      "commit": "00cc2af6690d2003ac673aeb5814c4589670096c",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "188375f114c7"
+    },
+    {
+      "repo": "AlphaJack/astro-sheet-loader",
+      "commit": "854c71a60bd08eb4141b6d08b9efaac2d8dc6131",
+      "stars": 15,
+      "monorepo": true,
+      "script_hash": "5b31d0b6c7c5"
+    },
+    {
+      "repo": "alvarosabu/modern-three",
+      "commit": "d2108d539035e0e7a65f234ae6e7ee2c25776ae9",
+      "stars": 211,
+      "script_hash": "3494a301bc3a"
+    },
+    {
+      "repo": "AndrewIngram/tupl",
+      "commit": "21ccc78c1399f42d7743334c43ed462766f74372",
+      "stars": 21,
+      "monorepo": true,
+      "script_hash": "ee6bee58cdc5",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "aniskip/aniskip-api",
+      "commit": "42cb2e29f748c61bceb5780b749f2724c70b55da",
+      "stars": 22,
+      "script_hash": "8cb68152b8e5",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "antdv-next/vue-vapor-component",
+      "commit": "a4c394a309d26909096b53df55b0b06e880a5189",
+      "stars": 11,
+      "monorepo": true,
+      "script_hash": "da98bf2ce7cf",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "anton-abyzov/hackathon-specwithcode",
+      "commit": "ebd2b90c111bff77df2d14c8e8c24ebb6cbb5efa",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "e23958dd730e",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "any-tdf/any-tdf",
+      "commit": "666236a1634b2a762ff2b6870c91a076644af044",
+      "stars": 778,
+      "monorepo": true,
+      "script_hash": "cab3e257a1c0"
+    },
+    {
+      "repo": "apphane-dev/karkas",
+      "commit": "b71ccdf7e30f677ca44a840162037cc2ba62af66",
+      "stars": 26,
+      "monorepo": true,
+      "script_hash": "d32465d84ead"
+    },
+    {
+      "repo": "Aquitano/aqt",
+      "commit": "9ca2a5b2e638dabadf257ae3f5b2597b1497aba8",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "05576e635c21"
+    },
+    {
+      "repo": "ardamayk/harmony",
+      "commit": "f339a80e20de2e9ddf38b40e65d780bcdc4cf21c",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "cd54e6919fa7"
+    },
+    {
+      "repo": "areal-project/AReaL-Harness",
+      "commit": "c7f2c480dc111e5cdc87b2c80e7155bd281c6c91",
+      "stars": 10,
+      "signals": [
+        "cache_ci",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ari-party/t3code",
+      "commit": "daa0c4c33cbdbd6e7320d90e900d3265f08aed77",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "10e1505f7e99",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "arianrhodsandlot/retroassembly",
+      "commit": "ef21f70f52fe4c7188f650499b6e7f508c5e5a6e",
+      "stars": 1171,
+      "script_hash": "afb2f463cb17"
+    },
+    {
+      "repo": "arikchakma/kumoh",
+      "commit": "faeb4740ac46c1e0199f703ac5f7fdf602de48c3",
+      "stars": 11,
+      "monorepo": true,
+      "script_hash": "05614d2a7366",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "armanmursali/E-LKPD",
+      "commit": "0b07742b488c757e38e44ad8aad7aec285d25cc1",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "ArnabXD/Dropbox-Index",
+      "commit": "d6453b70f2727e9ff33168ca79413997894311c4",
+      "stars": 32
+    },
+    {
+      "repo": "Arroxy/Arroxy",
+      "commit": "b4ce4fd805f168e302218cdf514fb50283885525",
+      "stars": 898,
+      "monorepo": true,
+      "script_hash": "7c7b6cb362d0",
+      "signals": [
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ashakirzianov/t3code-extensible-bach",
+      "commit": "fbd954d68c6de64ae0c1fd7218e1861efa2de8a2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "8ee1d6f3d7a2",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "audreyt/ethercalc",
+      "commit": "b29dadca75f0c9499659c78deca0116ea150006a",
+      "stars": 3067,
+      "monorepo": true,
+      "script_hash": "919ac039444b",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "AUTO-MAS-Project/AUTO-MAS",
+      "commit": "34a54ad3485b969ea09566248a0174bf5e34db24",
+      "stars": 815
+    },
+    {
+      "repo": "aws/graph-explorer",
+      "commit": "cb692b1f97292573949b9c8ed8ef89e755156e58",
+      "stars": 494,
+      "monorepo": true,
+      "script_hash": "a43e3945d496"
+    },
+    {
+      "repo": "aybinv7/capuchoo",
+      "commit": "51bc1e6ed31d70c5dadb897c1b387977e176facd",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "babually/bongo-template",
+      "commit": "0d804e6c4e3c3ccbdd23271f2fa7dfc808f36a64",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "8735aec670fb",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "backmatter/tex-ls",
+      "commit": "56a66bfd6c888741a8758381ec42aa3e962dbc36",
+      "stars": 0,
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "BananaIIya/Foreman",
+      "commit": "340d0d82a89dce997422b26a214e6329dfd4cb12",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ed393e832420",
+      "signals": [
+        "advanced_cli",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "baxyz/folioscope",
+      "commit": "f937db72d2ecf4080dcdd167069bf4e8fc07be3a",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "benkraus/herdr-mobile",
+      "commit": "78148a20955e9e988ff197497cd3b9106896f51d",
+      "stars": 67,
+      "monorepo": true,
+      "script_hash": "8afde979c89d"
+    },
+    {
+      "repo": "betterapps-hq/buildkit",
+      "commit": "93c873400b09ef2872ad1df84b166f513b2d3d43",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "4b452505ace1",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "beyland-dev/tincan",
+      "commit": "956e6ab0da06cf2d5eea191fb44835b123a1654b",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "303e485b0c74",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "bobfw/react-antd",
+      "commit": "f44e8b422f554d2c49ba3d3e8f1fa401d7ca9a05",
+      "stars": 23,
+      "script_hash": "2fa2cf6a1c18"
+    },
+    {
+      "repo": "borrowdev/borrow",
+      "commit": "24972349bff388387b2bd6c04d6c068b5f4e0300",
+      "stars": 39,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "botiverse/raft-design",
+      "commit": "d25e68773162ea22a7dc1e9ef6092854d0451f1c",
+      "stars": 53,
+      "monorepo": true,
+      "script_hash": "027b1e5c6f54",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "bracket-computer/itzmono-vite",
+      "commit": "d2517aecfe5952fb334d81303cab64fccb091cbc",
+      "stars": 66,
+      "script_hash": "a240464bb51a",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "brainjamworks/scaffold",
+      "commit": "d1dc5eb0f451c1d835714825bec597191be65fd1",
+      "stars": 10,
+      "monorepo": true,
+      "script_hash": "6f07d0f41728",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "braintree/braintree-web",
+      "commit": "e17dc76782e64cb5adc70a9f536df3efdd06e01d",
+      "stars": 458,
+      "script_hash": "75e0457751a9",
+      "signals": [
+        "cache_ci",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "braintrustdata/agentbehavior",
+      "commit": "fff55886099daa29c2e67500550b308ce7adb63b",
+      "stars": 380,
+      "monorepo": true,
+      "script_hash": "ff334d91285a",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "braintrustdata/eval-action",
+      "commit": "e74e2f7a9a849957560f85caed2fb2d2268cf74b",
+      "stars": 21,
+      "monorepo": true,
+      "script_hash": "183e02c2bb51",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "brandhaug/b2b-saas-starter",
+      "commit": "506ff5311adf8059544829c2c7d7d63658d4ba9f",
+      "stars": 56,
+      "monorepo": true,
+      "script_hash": "d0066838cdf0",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "brandhaug/hexwardens",
+      "commit": "019ba17c9fe5d30d852401f46ee854324ff8956d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "45a894bd89ee",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "brandonxiang/vueleaflet",
+      "commit": "5caec92d05070129f424df9db54140a5dafaa115",
+      "stars": 191,
+      "script_hash": "c13ad16c7426"
+    },
+    {
+      "repo": "brandonxiang/wgis-kit",
+      "commit": "0b7c75a6a6c11fff601b85ca371806d3ecadd051",
+      "stars": 16,
+      "monorepo": true,
+      "script_hash": "d97190f675cc"
+    },
+    {
+      "repo": "Brayden/townies",
+      "commit": "331e64ab79c7e093dd9aaa39b1162b481d4a08f9",
+      "stars": 58,
+      "script_hash": "507b49d5d961"
+    },
+    {
+      "repo": "brazilian-utils/javascript",
+      "commit": "b8bd1692edfd620176c3b685e26ce8053584d9f2",
+      "stars": 1687,
+      "script_hash": "b714a275e1d3",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Brendonovich/cf-effect-experiment",
+      "commit": "83a87137e5fe864e50b713c1068b09f1fd178b2b",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "575fdd6367e3"
+    },
+    {
+      "repo": "BryanReyes-dev/Evergreen-Estates",
+      "commit": "7ae629086228c1f9b6890fa76898756081479cac",
+      "stars": 1,
+      "script_hash": "529ed7aa6ec6"
+    },
+    {
+      "repo": "bskimball/tanstack-hono",
+      "commit": "e2446a090cc9076cdc5a41db26a55257a9211623",
+      "stars": 119,
+      "script_hash": "14c12aa3e13a"
+    },
+    {
+      "repo": "BudgetBuddyDE/BudgetBuddyDE",
+      "commit": "f4cfc0e124a87453c674c9796dc0ede85ea3774c",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "43785d71772a"
+    },
+    {
+      "repo": "buqiyuan/vue3-antdv-admin",
+      "commit": "0af814054c4c1d8b1b6058da10d3307353c98a1b",
+      "stars": 4112,
+      "monorepo": true,
+      "script_hash": "dfdb29f4ebda"
+    },
+    {
+      "repo": "cbcruk/react-pdf-editor",
+      "commit": "d56c7f8519b786dedf3a5fc3455d77da51870cdd",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "48fb0c480083",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "centerionware/mailflare",
+      "commit": "85a5280b1bcd41e6aac49e9a7894601b70dc8f40",
+      "stars": 0,
+      "script_hash": "1af10abb3ed5"
+    },
+    {
+      "repo": "ceopaludetto/pi",
+      "commit": "dccc42c5fcb4f34f408215d0d890c75032045a4d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "e48a8b089772",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "cephalization/phoenix-mobile",
+      "commit": "2e8929595414fe78f51c9fed307d76029e8caf98",
+      "stars": 1,
+      "script_hash": "7b64c7becbdb"
+    },
+    {
+      "repo": "chao921125/vue-vite",
+      "commit": "10a872a2b3a6f5d47a3f5ab7644ee225fcf389b6",
+      "stars": 165,
+      "monorepo": true,
+      "script_hash": "b56b5722158b"
+    },
+    {
+      "repo": "Charles5277/void-deploy-10021-repro",
+      "commit": "8684aba80af4d733874c96dfacf9e211f4dad6d6",
+      "stars": 0
+    },
+    {
+      "repo": "chenxin-yan/crust",
+      "commit": "fd2c766bb99532a18795626e196f755ebe849d7f",
+      "stars": 417,
+      "monorepo": true,
+      "script_hash": "471738d33c70",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Chia1104/motoko",
+      "commit": "53aaa14bf05d7b2b58e653aeaf72d592da17e6fc",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "chibivue-land/chibivue",
+      "commit": "94c4246813acab56d59efc6da6380a22bc4e47bb",
+      "stars": 743,
+      "monorepo": true,
+      "signals": [
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "chlbri/app",
+      "commit": "cf516a95dd7d89eaa474e4f48aa3b6de6df1e567",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "910c27bc02e4",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ChronicStone/typed-xlsx",
+      "commit": "69a1575ab76dc5ce5e6ab6a7d4c7c964afdcc371",
+      "stars": 172,
+      "monorepo": true,
+      "script_hash": "44289a0455d6"
+    },
+    {
+      "repo": "chroniicallydiistracted/illumidroid-lorcana-bot",
+      "commit": "f10cf6355ffc68af69eaad54cf683d4a8a767d8f",
+      "stars": 0
+    },
+    {
+      "repo": "chungweileong94/server-act",
+      "commit": "d6c515e7724c757fc52343aceca5f42e87981d5e",
+      "stars": 35,
+      "monorepo": true,
+      "script_hash": "25e2fa225b88",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "cloudflare/kumo",
+      "commit": "fe91fb29da6ec1629e5c9c73a9a60b7095d407e1",
+      "stars": 4263,
+      "monorepo": true,
+      "script_hash": "8098c5f9f5c4",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "cloudflare/sandbox-sdk",
+      "commit": "dcbcb57f24eee2e13883c89d6fdf5eb4c708ac6f",
+      "stars": 1172,
+      "monorepo": true,
+      "script_hash": "26a2758bf58a",
+      "signals": [
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "cluk3/formidabile",
+      "commit": "b9835ebce27d6ec80a91c3008afcd8a66c5ec723",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "cnpm/cnpmcore",
+      "commit": "699b04d5d734b30c064f948100cb10d3c00db986",
+      "stars": 737,
+      "script_hash": "064f4915472b"
+    },
+    {
+      "repo": "CodeCelestia/Laravel-Template-Vue",
+      "commit": "f2d85231f25bcaddd38e4dc79e1d79569a80e7c7",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "codeworksh/codework",
+      "commit": "ebc4399594167c88ddd492a8afa2d9127cbde618",
+      "stars": 26,
+      "monorepo": true,
+      "script_hash": "bfc020a2c424",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Comamoca/dotfiles",
+      "commit": "0ba1150a149452ee4e6fc32c6eb3e168e29d0356",
+      "stars": 59
+    },
+    {
+      "repo": "compiled-run/markless",
+      "commit": "8797eafb9491f4e7937c9e0c855a3e1805a4a780",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "6cbddc6b8b1b"
+    },
+    {
+      "repo": "coodyapp/gdcs",
+      "commit": "2cf2d90d9ae8c09f02f92acc68e0e62b81606bf5",
+      "stars": 0,
+      "script_hash": "66bfb5e5a8f4"
+    },
+    {
+      "repo": "crosshatch/traits",
+      "commit": "4fd7b8781d276686881d255069238ecfb6073d38",
+      "stars": 152,
+      "monorepo": true,
+      "script_hash": "c18ec7131a18"
+    },
+    {
+      "repo": "Cruel/nt",
+      "commit": "63a2726e32829faa0157b2fbe73a41d18019c635",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "8e4d26230ea5",
+      "signals": [
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Crysta1221/shadcn-m3e",
+      "commit": "346746ead9435852cb596a38f8776fb144377a25",
+      "stars": 65,
+      "monorepo": true,
+      "script_hash": "f171899bc9cc"
+    },
+    {
+      "repo": "csslit/csslit",
+      "commit": "4ca88b77fd7de0b785d01dd4611846da856c1a47",
+      "stars": 2,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "cupcicm/t3code",
+      "commit": "0ecee78592d3b161c106c3aa444f5eaf13ccae28",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "8ea93bb0ff49",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "d4mr/opensesh",
+      "commit": "02f8e9a4d9a5d5f2a515441dc1c4185c83a4c8b0",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "41508c80af38",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "daangn/seed-design",
+      "commit": "b1bf9162fb0bac55beca65cf1ca1688661195972",
+      "stars": 1195,
+      "monorepo": true,
+      "script_hash": "42fb669eda9a"
+    },
+    {
+      "repo": "danestves/outlayr",
+      "commit": "dc88f0b367824fc42e24dcd9c90f5e4aa37c436c",
+      "stars": 54,
+      "monorepo": true,
+      "script_hash": "f44c4ef03f17",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Daniel-Griffiths/cloudflare-expo-ota-updates",
+      "commit": "aee3b35ceb22bc701921e103d00e9224ad00ee4d",
+      "stars": 15,
+      "monorepo": true,
+      "script_hash": "b29121e465aa"
+    },
+    {
+      "repo": "dbuldum4/autoresearch",
+      "commit": "9eab23653134c0df93f1e3e9b260d6ca74b95ea4",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "cf88e0b638fe",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "dcversus/wa-mcp",
+      "commit": "9e7279239e795fad9fa89fcb0ab677a8b2fe1410",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "526c1c8986b9",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "commit": "9c05f1c3dd79dd0bf7abe3059bc732be2679f5b6",
+      "stars": 119055,
+      "monorepo": true,
+      "script_hash": "a24867ada977"
+    },
+    {
+      "repo": "deltabox-studio/toolchain",
+      "commit": "36e1cd445c7ff48da909e29b43a2212fc5ebe82c",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "5de55d3f44d5",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Deltares/fews-ssd-requests",
+      "commit": "bca9ed14fa0ecba402bd203a7d253f4fc603b85b",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "b4d5dd3795c0"
+    },
+    {
+      "repo": "demarche-numerique/demarche.numerique.gouv.fr",
+      "commit": "dc7dd64b8cb8c2169911557e1d584c10cb4704b7",
+      "stars": 273,
+      "script_hash": "9b135d2b48c4"
+    },
+    {
+      "repo": "DemoMacro/docen",
+      "commit": "20f483aaa97bc2580775d87863c007fe49797970",
+      "stars": 73,
+      "monorepo": true,
+      "script_hash": "6213a8363147"
+    },
+    {
+      "repo": "dev-marzahn/omnarr",
+      "commit": "05952c096931ef0ef0c885c96aa30a8d5715710d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "b482e81850ac",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "devjiwonchoi/busyboy",
+      "commit": "b1a9a6a8c753020f8e8b38d834907c21cc3bb0d3",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "a091f9e07ce0",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "devshahoriar/mailflare",
+      "commit": "b424e7b6da8155f56307129dae501b69fdf83775",
+      "stars": 0,
+      "script_hash": "1af10abb3ed5"
+    },
+    {
+      "repo": "diegoavalon/pulse",
+      "commit": "a435076bc1c70bfa81c0106948f8ccbc298bdce4",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "dim-stream-deck/com.dim.streamdeck",
+      "commit": "44db4824f13e4fecd99c1ae2fec1ff43ae317840",
+      "stars": 22,
+      "monorepo": true,
+      "script_hash": "79e8a5857b58"
+    },
+    {
+      "repo": "djosh34/t3-optimizations",
+      "commit": "902fd214663c44548fbfe6646cc1bd8cc174378d",
+      "stars": 0,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "dmmulroy/cf-twitch",
+      "commit": "e080fd065a0fa15e83011175f8772af06f1a79e6",
+      "stars": 10,
+      "monorepo": true,
+      "script_hash": "e3716dd55346",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "dmmulroy/cf-workflow-pool",
+      "commit": "7d9d0d2d1528f128d795f55c931c89689f7e0286",
+      "stars": 75,
+      "monorepo": true,
+      "script_hash": "66b867d69fdf",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "dmmulroy/herdr-ts-sdk",
+      "commit": "7cbb07f419c300f4a03a6c9ee041d2f523f4c500",
+      "stars": 58,
+      "script_hash": "d8ed80c54ad5"
+    },
+    {
+      "repo": "dmmulroy/overseer",
+      "commit": "1261abd5dff295bb039c81e9a8c342a9a62f23ef",
+      "stars": 247,
+      "monorepo": true,
+      "script_hash": "4904f190950f",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "dmmulroy/shaledb",
+      "commit": "185bb74ba350b640bf7068700a6b8c88110cc727",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "c294ebaaf63b",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "dmprav/merit",
+      "commit": "8e484c846f87412f67e30021e8cf2b072dee98bc",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "DominikScholz/dscode",
+      "commit": "6a8119b8c2e8d3fefb0504c1bab49dca998a866e",
+      "stars": 9,
+      "monorepo": true,
+      "script_hash": "0684885997b8",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "dont-be-evil-company/excalidraw-desktop",
+      "commit": "d6accee9665b25a35cff16e2e877ed049eef95c1",
+      "stars": 17,
+      "script_hash": "4084a8265cf6",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "dont-be-evil-company/withsecrets",
+      "commit": "5983d02e9dcce8780ff19b46c0c60e46dd635c9f",
+      "stars": 20,
+      "monorepo": true,
+      "script_hash": "2b63de6f973c",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "drsanti/freertos-pc-workshops",
+      "commit": "1d8a92d08218a0c8be08302a7fd688ba82cb26c4",
+      "stars": 0
+    },
+    {
+      "repo": "Dunqing/source-map-viewer",
+      "commit": "e8f7b3018838300cb092536d6e04a5dd58860216",
+      "stars": 18,
+      "monorepo": true,
+      "script_hash": "b6cb47b02093",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "dvanoni/notero",
+      "commit": "e8ae87af69914f9b35b7e5dbb69cfa613f69b8fb",
+      "stars": 3274,
+      "script_hash": "1b93aae3a80c",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "dyoshikawa/ts-template",
+      "commit": "254494091d50152b23bd96649e1c9024e6bfc188",
+      "stars": 1,
+      "script_hash": "5a9bb20ef9e2"
+    },
+    {
+      "repo": "ecomfe/dls-icons",
+      "commit": "0e2c04d94cb9a9bf840bbd11b5cd14cbd0e0ab2f",
+      "stars": 18,
+      "monorepo": true,
+      "script_hash": "13fa50cbab5c"
+    },
+    {
+      "repo": "edereagzi/kubereach",
+      "commit": "9fc714e7c88e11e80026250fb0846ee7ae3b552e",
+      "stars": 9
+    },
+    {
+      "repo": "Effect-TS/slopcop",
+      "commit": "ebba42fc57f7db0ccf3d763ebbdd2526e4876b94",
+      "stars": 34,
+      "monorepo": true,
+      "script_hash": "40c4f3859a03",
+      "signals": [
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "Effect-TS/website",
+      "commit": "47b9d444fd5b47d227acfff1414cfe7496a00cf6",
+      "stars": 163,
+      "monorepo": true,
+      "script_hash": "d951e997902f",
+      "signals": [
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "egor-sm/even",
+      "commit": "33d5236564a4bf4743d39e91e8dd03ed0720761a",
+      "stars": 62
+    },
+    {
+      "repo": "electather/nama-stream",
+      "commit": "3f5fe88c4f537c4be5c455b721336dc94ed15195",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "5a18bd29883e",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "elementor/elementor",
+      "commit": "ea6995528b0630ba651ef16133dc554b481c43ef",
+      "stars": 7105,
+      "monorepo": true,
+      "script_hash": "88a8e5508061"
+    },
+    {
+      "repo": "ElMassimo/vite-plugin-environment",
+      "commit": "62f87f8cc4dabd0886dca39cb8fec2674402f340",
+      "stars": 161,
+      "monorepo": true,
+      "script_hash": "484933133e2d"
+    },
+    {
+      "repo": "ElMassimo/vite-plugin-image-presets",
+      "commit": "f0e753d65455d285234ef9efab36d14e5c971558",
+      "stars": 263,
+      "monorepo": true,
+      "script_hash": "12a45c1a67cb"
+    },
+    {
+      "repo": "em-jones/staccato-toolkit",
+      "commit": "cfc066766d7db2dfba74ab8c5a1de603db86dba1",
+      "stars": 1,
+      "script_hash": "45bab887f152",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Emikael/e6code",
+      "commit": "40cdd40d8a4ed1460432aef2b382a3142277c690",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "7acdad4e7f08",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "EmilsValdmanis/compositions",
+      "commit": "6d01f0f0dbc91319cd9f78b04062674e9a9e5c86",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "308fca5493d5"
+    },
+    {
+      "repo": "emmanuelchucks/drizzle-expo-sqlite",
+      "commit": "e21217dc6840781665348eb4fa68b2a307357c47",
+      "stars": 61,
+      "monorepo": true,
+      "script_hash": "f8e91467bf65"
+    },
+    {
+      "repo": "ephraimduncan/duncan.land",
+      "commit": "33bf389af272d34d36463840e7c35a26153d1a54",
+      "stars": 40,
+      "script_hash": "292b3cd91201"
+    },
+    {
+      "repo": "evcc-io/evcc",
+      "commit": "1bb8952ddce335919b57a7c65db90bebceb18581",
+      "stars": 7664,
+      "script_hash": "784962fcea18",
+      "signals": [
+        "cache_ci",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "everton-dgn/boilerplate_solidjs",
+      "commit": "8100c738c9b87e67ca54462a2d0b58071bebd399",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "b7504798093b",
+      "signals": [
+        "cache_ci",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "evex-dev/popopo.js",
+      "commit": "3cd2642a86f20ecccfbd9ef8c3380d733c0c6b90",
+      "stars": 39
+    },
+    {
+      "repo": "Exelord/solid-services",
+      "commit": "ce0bcfdb1843fa0b2834f686d9e8d1a2e2a7dab0",
+      "stars": 102,
+      "script_hash": "52031f74b8d6"
+    },
+    {
+      "repo": "Exelord/solid-tasks",
+      "commit": "f35f8d165da41a1ab1f527dc2ba644c24a6b97ce",
+      "stars": 26,
+      "script_hash": "53fc2371a925"
+    },
+    {
+      "repo": "express-labs/pure-react-carousel",
+      "commit": "c1b9ff85587e15ca2e2dd89cda4ac974ecce54c2",
+      "stars": 1697,
+      "script_hash": "9d6be2ad3579"
+    },
+    {
+      "repo": "fabiogaliano/cadency-swift-toolkit",
+      "commit": "00629003b88394c2693c38e9b8bb4a405e8ed32d",
+      "stars": 0,
+      "signals": [
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "faulander/Jailfin",
+      "commit": "4e085b27826875a2c25185088cb89b8607541a4c",
+      "stars": 0,
+      "script_hash": "68f79660daba"
+    },
+    {
+      "repo": "Fausto95/lucent",
+      "commit": "e1e6251a0ed4bf1070eba6c1a97248abd1f46796",
+      "stars": 44,
+      "monorepo": true,
+      "script_hash": "ce77f0b5a876",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Fauzaro01/Cekara",
+      "commit": "033a27381fdee86ba60f4820426715caff4cdca7",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "84b7242b2e21"
+    },
+    {
+      "repo": "fdm-monster/fdm-monster",
+      "commit": "a8bc8788b9d33572b7f1fb254478cca4e27d67e1",
+      "stars": 201,
+      "monorepo": true,
+      "script_hash": "865e5af2cea7"
+    },
+    {
+      "repo": "ferax564/OrbiWork",
+      "commit": "e035456e40a2b0e4089dcda76b9d1ff3e12989d6",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "81af35c4e064",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ferhat-ulus/cevre_takip",
+      "commit": "b6ed7bb349abbcac33efb2f6d24c4cdf5ec073af",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "filipfalcon/czechhergame",
+      "commit": "ccca5ecdf1bf04c5e62c453689118ad331a041c0",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "finos/FDC3-Sail",
+      "commit": "333599afd2705c34302b67f99d028be5103d9d34",
+      "stars": 53,
+      "monorepo": true,
+      "script_hash": "d204d6673b7d"
+    },
+    {
+      "repo": "fisand/f3-app",
+      "commit": "59d1c4b2317ae1e707c60757639d2f41ff421387",
+      "stars": 78,
+      "monorepo": true,
+      "script_hash": "70453daa97b8",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "fossamagna/react-router-amplify",
+      "commit": "cf2701d34bb365dbe2494fa6a814ff4f5a4ca5ad",
+      "stars": 19,
+      "monorepo": true,
+      "script_hash": "e4284e7fc52f",
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "fouteox/fadogen",
+      "commit": "9a9b49016db322ec536c80ed151974249ef91664",
+      "stars": 27,
+      "script_hash": "10a42cbc1a12",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "fouteox/pingcrm-react-inertia-laravel",
+      "commit": "97af98a6e974720798c6c8984ad5d03efba8c98e",
+      "stars": 51,
+      "script_hash": "daffcd50233d",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "freecorps/freecorpsNFE",
+      "commit": "03bfb32ad6c62e372c935e9e25598a39f56f1ff9",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "02735b77ce5f",
+      "signals": [
+        "cache_ci",
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "fullstacksjs/eslint-config",
+      "commit": "cea1a864e88e809184881f65bc61a3ea4f57e8e3",
+      "stars": 103,
+      "script_hash": "45061d853432",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "FutureProg/open-data-sync",
+      "commit": "31a178ffda8adff988bd89381c03bf5960475415",
+      "stars": 0,
+      "script_hash": "49d329fd1d04"
+    },
+    {
+      "repo": "gabrielhamel/event-flow",
+      "commit": "060ac1993e5f2018f7e2d511e2240b451f50c7e2",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "gajus/zod-compiler",
+      "commit": "bf27454c7fac003df8db86becf0b571657fa43bb",
+      "stars": 823,
+      "monorepo": true,
+      "script_hash": "82f538accac3",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "GaKireiTsuki/finesoft-front",
+      "commit": "b752bfd5924275c3456b0e252d4ab32e6bcbd00e",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "21e5ef3c4006",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "gerejedetu/apollon-scrobbler",
+      "commit": "359238a6813f52243d1f7c60668d00c3736c5e9c",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "getarcaneapp/arcane",
+      "commit": "3e15b36582687f019a0ba68feb35cf65bf0bf354",
+      "stars": 10604,
+      "monorepo": true
+    },
+    {
+      "repo": "getsentry/vanguard",
+      "commit": "0e63d8449d9b5c4372b86d0307415886dcbfd0cf",
+      "stars": 38,
+      "script_hash": "a8ad10804e4f",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "commit": "2cf5fdb9a531b278e23c3f852b1578641fd9b533",
+      "stars": 136456
+    },
+    {
+      "repo": "GingertronMk1/nottshurricanes",
+      "commit": "8fc730ed17b08c2e27383d193325bba15f60dca8",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "9cb95fe53219"
+    },
+    {
+      "repo": "gitify-app/gitify",
+      "commit": "ac3ee4334fd79ef047088c6847c9c4c0cbf18c3a",
+      "stars": 5403,
+      "script_hash": "38f4d62a2c83",
+      "signals": [
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "GitJarno/Stemcells",
+      "commit": "83235bb951b62d651db66130e5029303e13fe2ff",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "10e1505f7e99",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "GLANZ-CREATIVE/starter",
+      "commit": "180063498de47b0a554200b2561805af056ae864",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "4bb1df8798c5"
+    },
+    {
+      "repo": "Goctionni/twine-dugger",
+      "commit": "a1d64c4c57d770982759ef6c2f7097c2317f98fb",
+      "stars": 9
+    },
+    {
+      "repo": "Grealishgit/vite-project",
+      "commit": "588eb172295617f1be243d65a7320deee29c2af8",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "greatfrontend/top-javascript-interview-questions",
+      "commit": "2e70b432f1c095951d87486b5829461699efa1a9",
+      "stars": 10171,
+      "monorepo": true
+    },
+    {
+      "repo": "guangzan/tona",
+      "commit": "b7c3dbda251024af3cd95557845d6e303b8be340",
+      "stars": 253,
+      "monorepo": true,
+      "script_hash": "1e961a7496e5"
+    },
+    {
+      "repo": "gulgle-project/gulgle",
+      "commit": "3da9ff01b515979a622b279b2bb846ef36c763a1",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "c254a2d44ac4"
+    },
+    {
+      "repo": "guoxk-me/gtab",
+      "commit": "1d95ea4be3c20c0c37947c028adb6d6e6bf8f5e6",
+      "stars": 0,
+      "script_hash": "a92c6397a299"
+    },
+    {
+      "repo": "gw31415/blog",
+      "commit": "cd21d8a472c927ed434b8561ca104b1eff3f3474",
+      "stars": 1,
+      "script_hash": "fc9ce879236b"
+    },
+    {
+      "repo": "halo-dev/cli",
+      "commit": "8fa462526f311c5766cace382ec0916b3414e07e",
+      "stars": 31,
+      "monorepo": true,
+      "script_hash": "b54a57c3c66a",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "halo-dev/halo",
+      "commit": "1d7bee4ca5a82a641ce6523b03537f73eb02c3a0",
+      "stars": 40415,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "halo-dev/theme-earth",
+      "commit": "c3672d1dacfefb0a4ae3e249b0cc863a59e63fd0",
+      "stars": 65,
+      "script_hash": "91f9e5eb6ee1"
+    },
+    {
+      "repo": "hamedniroomand/nuxt-layerscope",
+      "commit": "a5fbc5913664733e971c8cde3d4b2d2479b5cdd0",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "bc3edb8813df",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "HannoKruger/t3code-old",
+      "commit": "40dd361ef52cce434e0b8319512c75a5861056d8",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "c9836f5d4455",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "harrysolovay/traits-poc",
+      "commit": "e2073b983db030f0c220d1337815d9fab0aa9de0",
+      "stars": 43,
+      "monorepo": true,
+      "script_hash": "9b7a05515d0e"
+    },
+    {
+      "repo": "Hasnayeen/invobook",
+      "commit": "a94893c924e7b8f633ea0b5c3d22f01f30bcf342",
+      "stars": 2235,
+      "monorepo": true,
+      "script_hash": "9ddd5550f3a5"
+    },
+    {
+      "repo": "HaukeSchnau/projects-sdk",
+      "commit": "198b7744baca79dd2de35a0cdf871c71bb72d868",
+      "stars": 0,
+      "monorepo": true
+    },
+    {
+      "repo": "HazAT/pi-solo",
+      "commit": "7bb98f70b777c996cd3e840d1ed514ba3b8b0da7",
+      "stars": 45
+    },
+    {
+      "repo": "hehehai/x-hiring",
+      "commit": "e0e10e2af8f5c8cbc318722e8ca436cdf595b3c2",
+      "stars": 458,
+      "monorepo": true,
+      "script_hash": "cf3701a2a7d2",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Heiwa-Limited/heiwa-universe",
+      "commit": "54661abc5f2af6ea847bc269f33e2adfa7e61d55",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "67afe9419ecf",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "HermesOliho/pparkin",
+      "commit": "a22e16ed8027d707bf79f8c8a160ea195efd8921",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "heyq02/keyboard-source-locker",
+      "commit": "0d54a0e96366b417e7b8132ecce0ba68e1299974",
+      "stars": 100,
+      "signals": [
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "hieunc229/mailflare",
+      "commit": "1976c2671ad4957d591be42f6f683cb238ba90f3",
+      "stars": 7763,
+      "script_hash": "17b38a589e81"
+    },
+    {
+      "repo": "HipsterBrown/xs-dev",
+      "commit": "c9bfcbd71e201913f67a96ac3a42f93ded639668",
+      "stars": 60,
+      "script_hash": "1ae4f7677745"
+    },
+    {
+      "repo": "HK-SHAO/RayTracingPBR",
+      "commit": "84c1c0dc5a2909c2f32aeda7949735fee7e17bf2",
+      "stars": 137,
+      "script_hash": "a83048420c4d"
+    },
+    {
+      "repo": "holoflash/oxlint-tui",
+      "commit": "f9304741fe65d1de8a464fcfa690c3fcaf46aa5f",
+      "stars": 26,
+      "script_hash": "faac31eaf768",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Hoshik1ra/xiv-todays-frontline",
+      "commit": "09a08accc37378cd52e88043d88a204fb6f5ad9b",
+      "stars": 0,
+      "script_hash": "13910f99be76",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "htang10/PersV",
+      "commit": "65ffd72fafd1532ca4e2603459db6220d567ffcf",
+      "stars": 1,
+      "monorepo": true
+    },
+    {
+      "repo": "hunzhiwange/ruejs",
+      "commit": "0b5cd4ef897d60459a341f8f15f2346d85d5c203",
+      "stars": 8,
+      "monorepo": true,
+      "script_hash": "4e6c0fe38256",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "huylenq/hydrogen",
+      "commit": "5de6ee4043cc7e35361b177b4a6405a12ae8737d",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "a091f9e07ce0",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "hvnxdr/openteam",
+      "commit": "8e9519e48e8f6aa97b99ddd6bbdcd6806e72a816",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "hyfdev/css-fuzzer",
+      "commit": "2ee447b72c32adb94fced74c9ec5833977a6eeea",
+      "stars": 0,
+      "script_hash": "37b332c3a146"
+    },
+    {
+      "repo": "hypervel/components",
+      "commit": "36807f2e08ea48530f343bbff515d2a6d17f0340",
+      "stars": 33,
+      "monorepo": true,
+      "script_hash": "6ab7c480e915",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "imaimai17468/digital-agency-icons",
+      "commit": "385b2690c789174bb52527b9572c5d047fe12f95",
+      "stars": 113,
+      "monorepo": true,
+      "script_hash": "90877899e75f"
+    },
+    {
+      "repo": "imba97/bilibili-toy-starter",
+      "commit": "341b6bfbd3e3be4981493a9f8ba276bae5155032",
+      "stars": 0,
+      "script_hash": "fcb37b30cf79"
+    },
+    {
+      "repo": "inertiajs/demo-v3",
+      "commit": "18b8bc156eedf079d7812835fcd6420347e17f3f",
+      "stars": 72,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "intentui/laravel",
+      "commit": "5f483078cc0f14410b9ac38254646bdb32e733cf",
+      "stars": 163,
+      "script_hash": "589083e9b2ce"
+    },
+    {
+      "repo": "interactive-inc/open-notion-client",
+      "commit": "9acb9d34f07bbf1dc8f2b1138e69de0db32a027b",
+      "stars": 5,
+      "script_hash": "c70425d3b4cd",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "interactive-inc/open-stack-app",
+      "commit": "7aa46df7cfff602920ff28b0b5ccdb088f13f839",
+      "stars": 2,
+      "script_hash": "30d83dcaa9e0"
+    },
+    {
+      "repo": "inthhq/inth",
+      "commit": "102d89c12b89011ac310111465327e4eda6273cd",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "50b36ccaea6d"
+    },
+    {
+      "repo": "intlify/vue-i18n-extensions",
+      "commit": "8bfa85134b6dc37d901c2ffb61077f77bed4aac7",
+      "stars": 103,
+      "monorepo": true,
+      "script_hash": "01b8a41a9706"
+    },
+    {
+      "repo": "itsfaqih/fama",
+      "commit": "23d4b06db5dfc147c5e0db8644ae7621c0ce5b03",
+      "stars": 234,
+      "script_hash": "7f7d4f94372f",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Ivy-Interactive/Ivy-Framework",
+      "commit": "c3c32f6dc250bf1a54a1b889a590d4209fc5e4df",
+      "stars": 440
+    },
+    {
+      "repo": "jacobragsdale/basis-ui",
+      "commit": "6986bf63eb8665b8a9439ea9a426c3f24cf6ff19",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jaegertracing/jaeger-ui",
+      "commit": "eeea668c32c288c858f8ba9bc915270ee6b9483b",
+      "stars": 1550,
+      "monorepo": true,
+      "script_hash": "bc061898c45c"
+    },
+    {
+      "repo": "Jahdir-Cartagena-Rivers/J1Code",
+      "commit": "c9b19be04d5128b9ce3199bdfff8b1b3794c2973",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "085eaf659e34",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jamiedavenport/policystack",
+      "commit": "ba6108e3a3456d826e4fd136550cc8e6510b17cd",
+      "stars": 165,
+      "monorepo": true,
+      "script_hash": "566993efc71e",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jamiedavenport/stet",
+      "commit": "8120e4499a5fdee521297c6213e469c1135a9b29",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "12640e0bfe69",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jamiewilson/aero",
+      "commit": "9ec8634a110b7c61c408ddf5e3bd62b5523f2d07",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "e8ea827baa25",
+      "signals": [
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jano-editor/jano",
+      "commit": "50e6bda63ad682b085de091385124bc4658c4dc2",
+      "stars": 33,
+      "monorepo": true,
+      "script_hash": "2c7532667e69",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "jellekuipers/kolm-mono",
+      "commit": "21dc0b86bd189055d5486caf7e62368ee08954f9",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "bb005ac9d05c",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "JesusFilm/phoebe",
+      "commit": "27d91d8d980fc13461b505f8c657ac4220421558",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "4adb2e7f2120",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "JohannesKlauss/react-hotkeys-hook",
+      "commit": "466dae4f891e814508a8eca64f89f5b22b4d49c4",
+      "stars": 3504,
+      "monorepo": true,
+      "script_hash": "bc39ff7728ce"
+    },
+    {
+      "repo": "JohannesKonings/cdk-toolbox",
+      "commit": "97116113b1bce9cb790bebefef3a97a5e6247961",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "eda97d0e222a",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "JoseAntonioNuevo/agentic-kanban",
+      "commit": "dc34fa29a05ef8fa8571b42ae5d4a4ff0eddaf90",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "5ebac576cc79",
+      "signals": [
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "JoseGalRe/code-standards",
+      "commit": "80bfc4feb0b41a2938b7f1f2c95eb591d540d44b",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "a0420774fa91",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jpgaliza/ats-resume",
+      "commit": "f5fb902557869ec5573b3d2238d6380e7ee06f50",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "1cc1c39d14ff"
+    },
+    {
+      "repo": "jphastings/asteroid",
+      "commit": "d4936399523cb02b0e3cd50b0e1233c329c20c51",
+      "stars": 0,
+      "script_hash": "ce901f6daa3e"
+    },
+    {
+      "repo": "JPSAUD501/j3-bots",
+      "commit": "6af78263407d15338613c80300bf1b14e7ccc58b",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "3a7acfc4cf9c",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "jsnanigans/blac",
+      "commit": "c0522ff0ff2252dab0c37c2acef378d28befdb2f",
+      "stars": 41,
+      "monorepo": true,
+      "script_hash": "296c4abe1433",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "jswny/trajan",
+      "commit": "50c9ab5bcf9e90c2aabd20d5316c5cb129b6af0c",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "junctor/hackertracker-web",
+      "commit": "95bee8eae700c5f987708f74b532e3587a1936e7",
+      "stars": 24,
+      "script_hash": "e75b77881229",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Justineo/working-with-ai",
+      "commit": "3e38ae89644b76b1c6e805cc3c82cb8ca239931e",
+      "stars": 322
+    },
+    {
+      "repo": "justjake/fujimod",
+      "commit": "1522dd3e9b49bf929ff098c08ed24ed5d58db0ca",
+      "stars": 316,
+      "monorepo": true,
+      "script_hash": "5bfb5e0d73a7"
+    },
+    {
+      "repo": "K-Mistele/stegosaurus",
+      "commit": "1a48a36944986c48a66ed9bb55756ea3e32b6456",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "f53dcc59eab1",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "k35o/k8o",
+      "commit": "bcd312a16d7acd25739d4ca5c66acb4c00cbb772",
+      "stars": 6,
+      "monorepo": true,
+      "script_hash": "26b155e1f315"
+    },
+    {
+      "repo": "K5desu/dify_rasbery-pi",
+      "commit": "5075d544c863a8725591f12fc580f4ca92650c25",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ea3eb47e3749",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "kaitencloud/kaiten",
+      "commit": "5ffdaa810fc6e329f4b4e408409fbe78442bf57f",
+      "stars": 25,
+      "monorepo": true,
+      "script_hash": "27e87eaed289",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Kartore/openapi-client-ts",
+      "commit": "de030e859f785991029535a2be0ec840ddd645d6",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "kchobantonov/jsonforms-react-renderers",
+      "commit": "336ffc97cc39a830c9f64b25943576e14d9d8e6d",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "7147aaa1dcf9",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "kenn-io/forge",
+      "commit": "2fd827acc02601636cf79fd1feec7715d17fc1c8",
+      "stars": 201,
+      "monorepo": true,
+      "script_hash": "50068b665909",
+      "signals": [
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "kev1n/Julia",
+      "commit": "7c41a00b9a3f2f9e584d2a9983cb2f944d4df93a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "7dba9b9bf4b1",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "KeyChord/Chord",
+      "commit": "a749930f29c0559bd0369cd3bb5878f5fa98fefb",
+      "stars": 28,
+      "monorepo": true
+    },
+    {
+      "repo": "khabzdev/spaceship",
+      "commit": "16274c4b351783a4866ece2a56287d02f81647bd",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "kipingor/sledeci",
+      "commit": "779aa78af2a985cfbbafe25c9b46b9459a636231",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "0346769ce358"
+    },
+    {
+      "repo": "kirill-konshin/next-electron-rsc",
+      "commit": "30bc490e5631faa538e03ddef356361682b3ebd3",
+      "stars": 132,
+      "monorepo": true,
+      "script_hash": "059ae7b49d9e",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "klink-ing/squircle",
+      "commit": "5d92b8c94597b5f1f484ebbd4685f06cea5a6238",
+      "stars": 12,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "koel/koel",
+      "commit": "61d3d21570fd6fa1641e52428e7cfe8044fc6801",
+      "stars": 17362,
+      "script_hash": "6e870a175185"
+    },
+    {
+      "repo": "krake747/kevinkraemer",
+      "commit": "fd38bf4967d9fa3103ec7fb9fef3b1a01184c0ba",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "01bed1b25df0",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "KrismithReddy12/dify",
+      "commit": "9e0e0e9ba3c19eb6e9a1791d9af330d10ca8e646",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ktchung/steamdb-exact-price-calc",
+      "commit": "b9eef80179b89e5ba19d8b11a828a9a2261e65e5",
+      "stars": 0,
+      "script_hash": "5a3add0e5e8a",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "L4Ph/touka",
+      "commit": "1fca69b5ccc9c46e6666de213bfe33d3452051da",
+      "stars": 46,
+      "monorepo": true,
+      "script_hash": "052b1794c1ac",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "langgenius/dify",
+      "commit": "c010204f0441ef0efff31443b167e0f73ee17dda",
+      "stars": 161984,
+      "monorepo": true,
+      "script_hash": "496d14021ff9",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "langgenius/mosoo",
+      "commit": "77264691423f99f91800ae8d5215def31ad013ba",
+      "stars": 166,
+      "monorepo": true,
+      "script_hash": "3ddd604420be",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Lantianyou/one-screen",
+      "commit": "7b8bf74cead47b9a9172a28896acfef05c282194",
+      "stars": 0,
+      "script_hash": "4bdd525f7942"
+    },
+    {
+      "repo": "laravel/echo",
+      "commit": "2e01e9d4d5debf3eb9e022e6bbad72d48f9bdd04",
+      "stars": 1358,
+      "monorepo": true,
+      "script_hash": "b207002eb0be"
+    },
+    {
+      "repo": "larsvanbraam/roadtrip-visualizer",
+      "commit": "43b7222b899eeef43aef28d0b5bb225aec943431",
+      "stars": 0,
+      "script_hash": "1cfe11ff2ae5"
+    },
+    {
+      "repo": "latrael/nabilcode",
+      "commit": "f4d45b8be4792cd9b08378b36f1d617b779cc668",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "c1a707285d58",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "lcweden/loudness-worklet",
+      "commit": "14da132945200543827df2f85779af579f9b3e29",
+      "stars": 14,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "lenell16/ditto",
+      "commit": "23e63c1377bf3112455776347214f272012e5bbd",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "2df462640381",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "leochiu-a/git-pr-ai",
+      "commit": "3b3ac5798abcce1b215399487876c301b2f3c228",
+      "stars": 80,
+      "monorepo": true,
+      "script_hash": "b8f2cfc9ae03"
+    },
+    {
+      "repo": "leonsilicon/character-evolution-dataset-1bit",
+      "commit": "cec131afe212000073738da11d1bed80981cc97d",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "252d33f5b6f6",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "leonsilicon/subtlex-ch-chr",
+      "commit": "86bcdc785acdd9e1ad072f4a9e3d6c93b7f3af30",
+      "stars": 1,
+      "script_hash": "c0e15664262d"
+    },
+    {
+      "repo": "liangmiQwQ/oxlint-flat-config",
+      "commit": "bf93a64e0546a54c3e4637d8da7e41bdf89e6d63",
+      "stars": 51,
+      "monorepo": true,
+      "script_hash": "06bdf2b7e5e8",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "liangmiQwQ/vue-oxlint-toolkit",
+      "commit": "dd18a6667b620704f3665d7f7ba1cbfa697c94c9",
+      "stars": 30,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "lightsound/tanstack-start-start",
+      "commit": "06cdc50bc01827d73446c73f22471b98d3cecaf7",
+      "stars": 24,
+      "script_hash": "c169faeb62ae"
+    },
+    {
+      "repo": "Limatura/tessera",
+      "commit": "d07fb6e93ebe59e6647d7b5a8d285b9c8a5927ce",
+      "stars": 84,
+      "monorepo": true,
+      "script_hash": "2915028b4a7f"
+    },
+    {
+      "repo": "livemapai/t3code",
+      "commit": "ce39c266508c5c0d5fc325b405bbc6b9cd3d86d2",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "589d699ec179",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "louislam/uptime-kuma-website",
+      "commit": "0c3532560bc28019a6494d3ad5cfb9c96fe3ad45",
+      "stars": 17,
+      "script_hash": "3fd891378b87"
+    },
+    {
+      "repo": "ltruchot/seed-pixi-typescript",
+      "commit": "3cd950508f2aa0a0392d56eba3e309a2012665ae",
+      "stars": 35,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "luisfun/discord-hono",
+      "commit": "eb6d1d667efbd6a94737a57b411feb6622adad1e",
+      "stars": 152,
+      "script_hash": "57ca52c85606"
+    },
+    {
+      "repo": "LuminescentDev/ui",
+      "commit": "ebe29373ed8fcb4513a2272e8d79b182bffcaf71",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "c2b1ceb436a9"
+    },
+    {
+      "repo": "LycheeOrg/Lychee",
+      "commit": "a7a7fe1bc8e2427f6130c8a0fe615dfc1344cfad",
+      "stars": 4339,
+      "script_hash": "f6ef827f9595",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "maddada/pm3code",
+      "commit": "54e1b7e4b8a1e399576ae18ec10d6ba86ba1e3a9",
+      "stars": 9,
+      "monorepo": true,
+      "script_hash": "d3c38c51b8fb",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "maelho/tasky",
+      "commit": "66e95257b38dc8dde35714c87e91a1dde4e22ffe",
+      "stars": 5,
+      "script_hash": "78f06920470b"
+    },
+    {
+      "repo": "mantinedev/vite-min-template",
+      "commit": "2abd4da065dae3a56d6f71eda1a8d6961f3bd772",
+      "stars": 44,
+      "script_hash": "e0f93aac3173"
+    },
+    {
+      "repo": "manzt/anywidget",
+      "commit": "c3fdea3739fc27c5dd892ef7d2bb1d3d12b3436f",
+      "stars": 953,
+      "monorepo": true,
+      "script_hash": "1c5703435c1f",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "maplibre/maplibre-compose",
+      "commit": "e7f57974340b1fd6914355e1e68ced105de5764b",
+      "stars": 595,
+      "monorepo": true
+    },
+    {
+      "repo": "maplibre/maplibre-native-ffi",
+      "commit": "adcef80194dba68ecd67af845f0b01ad692fd746",
+      "stars": 41,
+      "monorepo": true
+    },
+    {
+      "repo": "marimo-team/marimo-lens",
+      "commit": "14a75874b3b49f6a88b16a818a24707c5843538e",
+      "stars": 21,
+      "monorepo": true,
+      "script_hash": "ad3ff2f950cd",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "marimo-team/marimohub",
+      "commit": "a354130fe837839bd7184ad4e2ca1900dcf92a63",
+      "stars": 162,
+      "monorepo": true,
+      "script_hash": "b47313f5cf59",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "marimo-team/mdx-marimo",
+      "commit": "a73b87580ad9a48cac47d1b008d5199dfe9558ac",
+      "stars": 12,
+      "monorepo": true,
+      "script_hash": "1c17092b3fbc",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "mariusvniekerk/claude-bash-approve",
+      "commit": "77acfd3bf1a4b096081fb9ffcad6bf44bc91beb4",
+      "stars": 17,
+      "monorepo": true
+    },
+    {
+      "repo": "markdown-confluence/docs-markdown-confluence",
+      "commit": "7edb3a2695b6c45e255dfbd98523f6f4ed3ca2b5",
+      "stars": 14,
+      "script_hash": "ee537cd73790",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "markdown-confluence/markdown-confluence",
+      "commit": "4f652a656bf831e7cb1fd3cc40785eed731fdfc8",
+      "stars": 289,
+      "monorepo": true,
+      "script_hash": "f051886a94cb",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "MarkymarkLee/Photophobia",
+      "commit": "95596d85fc3b8cde6aef46bfe8d9e896b603ff64",
+      "stars": 0
+    },
+    {
+      "repo": "martpie/museeks",
+      "commit": "0927a594b7d515d79288781547e55824bfe1d769",
+      "stars": 2143,
+      "script_hash": "d0bcdb2748c7",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "masseater/masseater.dev",
+      "commit": "b7db797c4e089c0a47ca7a51aa327d2538ae5437",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "mathias7799/SaaSWeave",
+      "commit": "9766faafb22f48ad80ec30e178724c9b4b3cd5bb",
+      "stars": 6,
+      "monorepo": true,
+      "script_hash": "02bc48302c88",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "matschik/component-party.dev",
+      "commit": "4f2429f82cd6fa702f62f080e20cb5ef5d84cfca",
+      "stars": 3348,
+      "script_hash": "dbfe722bcef3"
+    },
+    {
+      "repo": "maverick-js/maverick",
+      "commit": "77365ed77e89b25efc0142540ae2acf1164fd2f4",
+      "stars": 78,
+      "monorepo": true,
+      "script_hash": "24fb2b5f78d4"
+    },
+    {
+      "repo": "maxchang3/BiliReveal",
+      "commit": "0053078ebb0412fcab3131d620effd0f409674e7",
+      "stars": 347,
+      "script_hash": "a75fb92feb41",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "maxknerrich/aett",
+      "commit": "fff4dcfea32e5bc11de029c8d49c21a1ebe2385d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ef2f7f5835c8",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "maxscn/vasa",
+      "commit": "52482e89f67efeb35aa8e91129e3b4747d153529",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "88763e2ffb6f",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "maxstue/unplayd",
+      "commit": "b7349ec26dcf8cd97e9978e4be965addfbae01bd",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "5bb2dd66c442",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "maylortaylor/breather",
+      "commit": "b0bf94dd196f6b1e7ab215601196455ee3c9a5b8",
+      "stars": 0,
+      "script_hash": "8db3e1a9017d"
+    },
+    {
+      "repo": "MCW77/mods-manager",
+      "commit": "9d31fc10a248519974fd4e570a033194743819d1",
+      "stars": 1,
+      "script_hash": "515ba2409b9b"
+    },
+    {
+      "repo": "MedSlimane/Aviary",
+      "commit": "6634945fa5e61b18262de9e7497c04cfd38ec4a2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "d6c2c04bdea9",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "meldarstudio/pms",
+      "commit": "78c39d50f0600e9f928f8997c522d42cde65e97a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "6d2132752c37"
+    },
+    {
+      "repo": "mercurian-labs/astrolabe",
+      "commit": "8ac9753b618992f83fc48267c1899e0d3d3605c3",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "19326a068674",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "MiguelsPizza/optical-adjust",
+      "commit": "5a0857f0401897f151e9b6a1511adda1aa1aae88",
+      "stars": 5,
+      "monorepo": true,
+      "script_hash": "c8d3f7854254",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "mihaip/infinite-mac",
+      "commit": "740992e36e9a5e2cda7da785f0c3e0e13d6cfaaf",
+      "stars": 1657,
+      "script_hash": "f14ede4045da"
+    },
+    {
+      "repo": "millionco/agent-install",
+      "commit": "dfda85aafde12eb053247776792b2e9a6e64335b",
+      "stars": 54,
+      "monorepo": true,
+      "script_hash": "be3ee8883505"
+    },
+    {
+      "repo": "millionco/claude-doctor",
+      "commit": "cb57f405f3afcdafc1bd5df0be1191f2843c7f6b",
+      "stars": 619,
+      "monorepo": true,
+      "script_hash": "5ea4f42b48fc"
+    },
+    {
+      "repo": "millionco/cli-to-js",
+      "commit": "824aa06bf74da6c743bc105d681be74fcf11cc6a",
+      "stars": 413,
+      "monorepo": true,
+      "script_hash": "6ad20a3113a4"
+    },
+    {
+      "repo": "millionco/deslop-js",
+      "commit": "de872f6275a1e2085be07d2b88a4cb493f819656",
+      "stars": 60,
+      "monorepo": true,
+      "script_hash": "62c3853e8796"
+    },
+    {
+      "repo": "millionco/expect",
+      "commit": "a26ea79f4b8c89773605ba83b3fdbb1166b12e81",
+      "stars": 3557,
+      "monorepo": true,
+      "script_hash": "5a9c4c073098"
+    },
+    {
+      "repo": "millionco/isolet",
+      "commit": "6e78cf8e52d4ace8a040638944e8208f7319bccc",
+      "stars": 409,
+      "monorepo": true,
+      "script_hash": "62c3853e8796"
+    },
+    {
+      "repo": "millionco/localterm",
+      "commit": "da498c6eaf099b2dca2161b2c1d872457087adfb",
+      "stars": 163,
+      "monorepo": true,
+      "script_hash": "4db23c4a5344"
+    },
+    {
+      "repo": "millionco/openstory",
+      "commit": "a5c49a54ca0750be42934acaa6bf294d02a9a8d4",
+      "stars": 23,
+      "monorepo": true,
+      "script_hash": "62c3853e8796"
+    },
+    {
+      "repo": "millionco/pookie",
+      "commit": "3b2756f588221077f4176a08d5fdea3c1f5e95ff",
+      "stars": 42,
+      "monorepo": true,
+      "script_hash": "62c3853e8796"
+    },
+    {
+      "repo": "millionco/react-doctor",
+      "commit": "b2e44c80865331af779a8f1b8492c75417bb8c59",
+      "stars": 15192,
+      "monorepo": true,
+      "script_hash": "9fd83cc84b9e"
+    },
+    {
+      "repo": "mimifuwacc/slidev-template",
+      "commit": "db0023769fd049ad9f157c366eff911f8d7c830e",
+      "stars": 1,
+      "script_hash": "93e776ba925d"
+    },
+    {
+      "repo": "mizchi/chaosbringer",
+      "commit": "7a473bf93c463bafc5232245baef0a0541f44ea5",
+      "stars": 49,
+      "monorepo": true,
+      "script_hash": "1e20e98c6bb5"
+    },
+    {
+      "repo": "mizdra/tsconfig-generator",
+      "commit": "9c40bf2e74d4acad2666dfe12b9ec894558c3a18",
+      "stars": 12,
+      "script_hash": "d99080efc4e1",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "modelstudioai/cli",
+      "commit": "1f6fdc7b4b5f2dbb2c717be7688e2c3d47b38737",
+      "stars": 376,
+      "monorepo": true,
+      "script_hash": "56c0846da7f9",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "moefyit/moefy-canvas",
+      "commit": "0af065aed5291abc3e5cde14dbeffe10896547c1",
+      "stars": 23,
+      "monorepo": true,
+      "script_hash": "5ac594e161b1",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "mohamedboumha/isga-absence-management",
+      "commit": "a0cba6a5080bfdfdb8949596faddab1be6fe13b8",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "mono424/hockeymask",
+      "commit": "8030ccf0f2ff58bb40587dcaef3ded79d0a8e2be",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "fbc30b998e51",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "moonrepo/moon",
+      "commit": "b95b37e3a07804b13cfb77370bbe1e9d7f2c3215",
+      "stars": 4203,
+      "monorepo": true,
+      "script_hash": "d8d70a66d812"
+    },
+    {
+      "repo": "MORE-m/dispo",
+      "commit": "84190a19af3070a9e1709d959b111ef6b7e1072d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "46fed992963b"
+    },
+    {
+      "repo": "mountain-loop/yaak",
+      "commit": "c52ad91120de990024e336ad7dbd14e412830820",
+      "stars": 19556,
+      "monorepo": true,
+      "script_hash": "4c55990380a3"
+    },
+    {
+      "repo": "mpsuesser/effect-oxlint",
+      "commit": "8abd928627f36f29ad99e350460a5349ea0f014e",
+      "stars": 46,
+      "script_hash": "a9222687ede4"
+    },
+    {
+      "repo": "mrsafalpiya/strictly-laravel",
+      "commit": "5fbfe6f809976b7834623b8c817c050b34f09529",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "601481730fdb"
+    },
+    {
+      "repo": "msmps/create-tui",
+      "commit": "ab56fa83d074e4e746ef6e31ae1a0e9986c7075a",
+      "stars": 147,
+      "monorepo": true,
+      "script_hash": "2e2b1dc54a7d",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "mst-mkt/slides",
+      "commit": "8866a8df35e81be9b8d7d5b05937c11e89ad8518",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "mtsgi/qremi",
+      "commit": "a5d919dc42eddf248282f05dcd63bbbd72c0299b",
+      "stars": 0,
+      "script_hash": "3b0dff14af50",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Muatasim-Aswad/job-tracker",
+      "commit": "1cbec9449e239f069d2adb7fc33c988c54857bd9",
+      "stars": 38,
+      "monorepo": true,
+      "script_hash": "c574dbb4c445",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "mugnavo/cove",
+      "commit": "b11d2df492172fde9ba43f4a3dcc6a12980d90fc",
+      "stars": 1407,
+      "script_hash": "b743a077f1c2",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "mweinbach/agent-coworker",
+      "commit": "799a580b93bcbf4782bce52df7b49e718e74424b",
+      "stars": 156,
+      "monorepo": true,
+      "script_hash": "dacd57a7e43b"
+    },
+    {
+      "repo": "mycontinuum-com/adk",
+      "commit": "198a5a9645e71e0ae6dd33b8da429e1fb28405f9",
+      "stars": 0,
+      "script_hash": "7d301d4aec9c"
+    },
+    {
+      "repo": "myles/myles-garden-utils",
+      "commit": "d9ba96fbf78ab7fc87648a9ba37e9e8414396377",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "477090322493",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Najmul-Hasan-Sobuj/ValenceKit",
+      "commit": "c9edbdc114c5708a131e8e7c13e0c2dfe0dbb329",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "d1708b6a22e0"
+    },
+    {
+      "repo": "nakasyou/teams-api",
+      "commit": "d76a20b288a227a6ea6ff31fbaac83b1de257296",
+      "stars": 43,
+      "script_hash": "77efced31857"
+    },
+    {
+      "repo": "nakita628/hekireki",
+      "commit": "1b1e0893f3e013bc0c7ce1ef9cec0c1f3b1c4ad1",
+      "stars": 5,
+      "monorepo": true,
+      "script_hash": "2150fbd1bb53",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nakita628/valibot-to-openapi",
+      "commit": "baae070b1d232d06d56b5099baf43308f9da96d1",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "c1430d1bc6a3",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nami2111/NeoBr-UI",
+      "commit": "080b9ff9e7ddd6b54399ddc44cab6c4d941160e0",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "36b501154b69",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "napi-rs/website",
+      "commit": "a0c5f4cebdd6791e58fdb50fbdebfe2ec96e78e0",
+      "stars": 26,
+      "script_hash": "0b0b3e67c5b9"
+    },
+    {
+      "repo": "NathanBhanji/fab",
+      "commit": "536ecb9ba504e9eca4777b1cae64e5225670fbc7",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "f7d6d5fd5295",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Neugierdsnase/aha-blog",
+      "commit": "cf149d374ce8106dd48a41c3e370660323b52561",
+      "stars": 0,
+      "script_hash": "4f33a579f583"
+    },
+    {
+      "repo": "neutree-ai/reviewdeck",
+      "commit": "bc3d3be5fc3c52cd0f0a114234335e57e9bd06a4",
+      "stars": 43,
+      "script_hash": "927be1b56f8b"
+    },
+    {
+      "repo": "neviaumi/financial-coach",
+      "commit": "130b3d1defcffd139106dd8043f8061ccbcd0579",
+      "stars": 0,
+      "monorepo": true
+    },
+    {
+      "repo": "newtonmunene99/mpesa-api",
+      "commit": "01d6222590984ec8fcf0f660e0c482d5ef57ef5b",
+      "stars": 118,
+      "script_hash": "34a3654bdf97"
+    },
+    {
+      "repo": "Ngineer101/turbodiff",
+      "commit": "2f4963633ddbe3b2d32257f4d17e736dbeb57440",
+      "stars": 18,
+      "script_hash": "2d8696a8338b",
+      "signals": [
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "NickCrews/open-minutes",
+      "commit": "f4f76808a65e3c17f1ef4af422c21a8d1ec0de11",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "0ab641fbc938"
+    },
+    {
+      "repo": "nicksan222/groam",
+      "commit": "d536afc0410b8151d1e2d62a77b9b5153ec05386",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "4033687e8c16",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nickytonline/mcp-typescript-template",
+      "commit": "934671a2d2b176bfc282462a485b90cee1aa7b4b",
+      "stars": 61,
+      "script_hash": "31c7c3ca3c37"
+    },
+    {
+      "repo": "NiclasvanEyk/chers",
+      "commit": "95cdf7df5b08033902d8172faec6f692956dce71",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "nightire/ainotation",
+      "commit": "29df7fb8c2e90340395c169c7b41f3ea0cff1d53",
+      "stars": 31,
+      "monorepo": true,
+      "script_hash": "66517edfb033",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "niieani/gpt-tokenizer",
+      "commit": "c0378b03a87d47b3f14ba306524f18df3142fba7",
+      "stars": 861,
+      "script_hash": "d9e4945e7647",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nkzw-tech/codiff",
+      "commit": "a06c03b6acca6ebd145bddc37ae496b95157be8a",
+      "stars": 1485,
+      "monorepo": true,
+      "script_hash": "9f30c1048526",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nkzw-tech/fate",
+      "commit": "d14b393cdbf742a0eee3e72299d893fba27e7eb7",
+      "stars": 1204,
+      "monorepo": true,
+      "script_hash": "61da2ddb47e2",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nobimn/mailflare",
+      "commit": "3ea71f106e0cd8de76b0bebded1f1ff10a9e20db",
+      "stars": 0,
+      "script_hash": "1af10abb3ed5"
+    },
+    {
+      "repo": "NoelDeMartin/aerogel",
+      "commit": "2f32abbecf8666ac63b179d9083243d3bfb1125f",
+      "stars": 21,
+      "monorepo": true,
+      "script_hash": "7823736c3781",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "NoelDeMartin/soukai",
+      "commit": "58b9f9d38c8ad1dbde16468ef5ee52ebc7652d46",
+      "stars": 31,
+      "monorepo": true,
+      "script_hash": "83c4e5e9534c",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "NoelDeMartin/vue-modals",
+      "commit": "987c3da2752582899ac2b0d59df052ea57672add",
+      "stars": 21,
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Noisemaker111/t3code-canvas",
+      "commit": "44ddc23653d8764ff826bbf2fdd72f52d1334d57",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "efa5a2923037",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "northgraindata/dbt-doctor",
+      "commit": "c818c3c98c24f430ac5f4f5209dafda24ec8f422",
+      "stars": 70,
+      "monorepo": true,
+      "script_hash": "e3578c936e26"
+    },
+    {
+      "repo": "NotRllyRn/t3code-voice",
+      "commit": "0bcedbe6977758cf7388c8b6521b0c5f9cea79a2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "8ef5469d0a41",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "Nouxx/sandbox",
+      "commit": "7c8581fcdb9d5b5d7c5663511e7eb44018fb522b",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "nperez0111/bookhive",
+      "commit": "6effb2a0277659cfa63df6d857b13215285bdad1",
+      "stars": 176,
+      "monorepo": true,
+      "script_hash": "ddf0fa667be2"
+    },
+    {
+      "repo": "nteract/nteract",
+      "commit": "869f0c8c488b4343ea4bd37f4360c1911aace218",
+      "stars": 195,
+      "monorepo": true,
+      "script_hash": "2e90b8662c22"
+    },
+    {
+      "repo": "nulab/bee",
+      "commit": "98445ff946854b8f87635180338682b423cb46a9",
+      "stars": 105,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "num-scope/pix",
+      "commit": "9b180ae16e76391f1842da43d7f53a6dbb1a6b9e",
+      "stars": 82,
+      "monorepo": true,
+      "script_hash": "ac08fe214949",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "nunomaduro/laravel-starter-kit-inertia-react",
+      "commit": "e570d37bf4c9f4fd517cc49f577a7a134bd0052a",
+      "stars": 254,
+      "script_hash": "2d2597d3c955"
+    },
+    {
+      "repo": "nurRiyad/vue-hacker.news",
+      "commit": "1f0ff134cc85935c2b57953b3c053760fd506019",
+      "stars": 33,
+      "script_hash": "dd1bd9796550",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "nvbes-org/nvbes",
+      "commit": "144d45c04b9450d02e8bca1c2517c9c206c123ce",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "96644844856b",
+      "signals": [
+        "run_config"
+      ]
+    },
+    {
+      "repo": "occar421/remark-gherkin",
+      "commit": "47e33cd4c1199d868095255214c9368b7c96ba8b",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "0be1e7cf43f3",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "oekazuma/svelte-meta-tags",
+      "commit": "b18760330245173855d91667ba9aaa2d098c8e3f",
+      "stars": 686,
+      "monorepo": true,
+      "script_hash": "e24cbc2c5f3b",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ohbug-org/ohbug",
+      "commit": "035fdf80e868c7d1353171a84133bae4c6cb6d7c",
+      "stars": 245,
+      "monorepo": true,
+      "script_hash": "cf0d3d8f65de",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "ohosvscode/arkTS",
+      "commit": "2e59b5434ee7d6a7bb68d03221f0ccd3852757a2",
+      "stars": 869,
+      "monorepo": true,
+      "script_hash": "63f086e66fa8"
+    },
+    {
+      "repo": "Ojoxux/Rattle",
+      "commit": "01079593de96e343c3be50ec29ef66955fd80f51",
+      "stars": 0,
+      "script_hash": "cc025e4c0176"
+    },
+    {
+      "repo": "OneSignal/onesignal-vue3",
+      "commit": "d924c7a83598dde789b43b19b8e96ac6eabc1dd2",
+      "stars": 19,
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "OneSignal/react-onesignal",
+      "commit": "e2df2fc88eaeee47369504d56e5a91a1f82f509c",
+      "stars": 86,
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "OneSignal/web-shim-codegen",
+      "commit": "b2811956ea124f9b95917f0bb60b52e8010de097",
+      "stars": 2,
+      "script_hash": "6c284d360be5",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "oniondas/mailflare",
+      "commit": "c294462f7031e85b42c9b66164638b0d207c72dc",
+      "stars": 0,
+      "script_hash": "1af10abb3ed5"
+    },
+    {
+      "repo": "onmax/comark-ui",
+      "commit": "afab7045d1dbfba2b1fc06ec7741efbb77cd8c93",
+      "stars": 43,
+      "monorepo": true,
+      "script_hash": "c7863e572053",
+      "signals": [
+        "cache_ci",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "OpenAyame/ayame-web-sdk",
+      "commit": "6f8016db5185c1de9d18bbe55ac6026ed9d064bd",
+      "stars": 24,
+      "monorepo": true,
+      "script_hash": "48e5cd6b2969",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "opensacorg/wicit",
+      "commit": "16983427dfc4126eaf672bf59209e3b025f737ea",
+      "stars": 19,
+      "script_hash": "d1e8894162f4"
+    },
+    {
+      "repo": "openstatusHQ/health",
+      "commit": "9ef536ef17537adfa255a159d25baf892854325e",
+      "stars": 19,
+      "monorepo": true,
+      "script_hash": "c09062c6ad13",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "openwatersio/seamap",
+      "commit": "2d869b8dbb3bf6f433f023d5223bbf88b08d8b71",
+      "stars": 24,
+      "monorepo": true
+    },
+    {
+      "repo": "orval-labs/orval",
+      "commit": "2503110cd040560d91d0406230441e52cfbc7c97",
+      "stars": 6662,
+      "monorepo": true,
+      "script_hash": "cc4f5a90abd1",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "oseughu/svelte-starter-kit",
+      "commit": "3bd812456f5c0eb1347b6cc56f1e4af6a8c93bdf",
+      "stars": 175,
+      "monorepo": true,
+      "script_hash": "79117ac1c012"
+    },
+    {
+      "repo": "ostrium-labs/loams",
+      "commit": "246ec9d73b15639ab690c5ecf4818e4862fe7afa",
+      "stars": 39,
+      "monorepo": true,
+      "script_hash": "8f92f06a211f"
+    },
+    {
+      "repo": "owocc/orbit360",
+      "commit": "7e394aad611dd89989b91dab9fb45488edb4d106",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "afbb1846c15e",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "oxc-project/oxc",
+      "commit": "bd83e3a0593631915fb66b1b8c086986f7906a69",
+      "stars": 23627,
+      "monorepo": true,
+      "script_hash": "dd36dddef481"
+    },
+    {
+      "repo": "oxc-project/oxc-browserslist",
+      "commit": "caf2c51c6b1330771fb8fde5f9f6dd8d8f4202be",
+      "stars": 62
+    },
+    {
+      "repo": "oxc-project/oxc-walker",
+      "commit": "3b3b1a2511c55b5c4b6c542c6890d8e0390775c9",
+      "stars": 127,
+      "monorepo": true,
+      "script_hash": "b3529dafc4fa",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "oxc-project/tsrs",
+      "commit": "47f674558bfde7426aa47aac85c7d89394ad7945",
+      "stars": 3452,
+      "monorepo": true,
+      "script_hash": "c4563e69d554",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pdfme/pdfme",
+      "commit": "6fc0c87e201d8d53302aeb507e9018b861e6852d",
+      "stars": 5097,
+      "monorepo": true,
+      "script_hash": "d633255b5be5",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "peculiarnewbie/comifuro",
+      "commit": "8684f8bf98550da9500f17e0636b945d96a7e78b",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "6c9d84fa45aa"
+    },
+    {
+      "repo": "PerfectPan/agent-kit",
+      "commit": "252447588ae0fab482c5a56be72881783d80f105",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "f11b03615068"
+    },
+    {
+      "repo": "perliedman/leaflet-control-geocoder",
+      "commit": "77f56e219731a236631fecfaadd32c1b32c2edbd",
+      "stars": 617,
+      "script_hash": "362f0123bfe6"
+    },
+    {
+      "repo": "petaxa/new-employee-career-vision",
+      "commit": "cb0d1d7c962e69a10608a73013c09ef03c9030bc",
+      "stars": 0,
+      "script_hash": "10e0ed59c6cb",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "peterjarian/plakk",
+      "commit": "c11badb33e806c57257ac43f90f85f0a20d12a53",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "fb6cc01223ca",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "phibkro/pg-outbox",
+      "commit": "484e2927f85c8253e55d15bc36a743b2365fb022",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "52e8b025f199",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "phoiex/AAAAGENT",
+      "commit": "afe36d1a445e2f717df1994f9909a84174c79e13",
+      "stars": 229
+    },
+    {
+      "repo": "phthalo-dev/typestyles",
+      "commit": "7d32fe4fac7897ae40492d349d4a24a474356d42",
+      "stars": 6,
+      "monorepo": true,
+      "script_hash": "d75bd1ecb0bf",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pi-ohm/pi-ohm",
+      "commit": "78478c517fff3eff27eb727f3eaf03a4191a87ac",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "cdc0d426a32a",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "commit": "201061894c1c76c211d9838a3e2af6eb6df3a248",
+      "stars": 81351,
+      "monorepo": true,
+      "script_hash": "977f120a5996",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pkc918/mpc-plus",
+      "commit": "e49e6968bed9a2bffaf928e85989302f9dd12fd4",
+      "stars": 31,
+      "monorepo": true,
+      "script_hash": "8c8d363af4c9",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pluralitybook/plurality",
+      "commit": "6effe4770df2010effb5f6c434127ba882d10006",
+      "stars": 676,
+      "signals": [
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "plusk/generative-processing",
+      "commit": "57f0c7930e17ceaa334bddccab915bda3fcbb386",
+      "stars": 12
+    },
+    {
+      "repo": "pnsk-lab/saizeriya",
+      "commit": "9c2b073403d1312e5d13a2639d10109b52d5ae06",
+      "stars": 361,
+      "monorepo": true,
+      "script_hash": "0b652d10dd29",
+      "signals": [
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pocket-id/pocket-id",
+      "commit": "603c7a84beda50f78e1d57134c6b73b733c244f8",
+      "stars": 10507,
+      "monorepo": true,
+      "script_hash": "96e48619ccad"
+    },
+    {
+      "repo": "poooi/plugin-ship-info",
+      "commit": "4abf4e64c3fd85cca17576774926dbfbc96315f5",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "fffed67118fc"
+    },
+    {
+      "repo": "popemkt/kb",
+      "commit": "aa46a09d9ecbf88e493fd46a575a1e179e75be3f",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "dffd8916f0ff"
+    },
+    {
+      "repo": "pradel/esbuild-node-externals",
+      "commit": "c5abbfd825192e859985b5f7d7eea4a688913f9d",
+      "stars": 80,
+      "monorepo": true,
+      "script_hash": "9afcdc4740f1",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "pradel/react-responsive-modal",
+      "commit": "4911b97c4aeaaa0e7cff77f8f8006f69208979b8",
+      "stars": 611,
+      "monorepo": true,
+      "script_hash": "9afcdc4740f1",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "pradel/stacksindex",
+      "commit": "2b53d4be922b63b6f3bb6da327dbfbb139dcf793",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "dce33d356f60",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pradel/stackspulse",
+      "commit": "3f81388ff35a15842cbcfa9168b86f3c5cf43823",
+      "stars": 13,
+      "monorepo": true,
+      "script_hash": "c0b6fc74af8b",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "prncss-xyz/dev",
+      "commit": "93555ffdd56048da0390c5b969fc8de5e557d2c3",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "133ba097d102",
+      "signals": [
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "progfay/nextjs-ssg-rewrite-rule-gen",
+      "commit": "d8b3c36e8c7e1ff85afc9a52a998d8a73921b725",
+      "stars": 13,
+      "script_hash": "a62b940e5057"
+    },
+    {
+      "repo": "putdotio/putio-cli",
+      "commit": "5f4551d0993dd44ceac83cb03055e2852de63220",
+      "stars": 9,
+      "script_hash": "06be499144e8",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "pylon-code/pylon",
+      "commit": "b6b3bbe88db0a7482f64b559cc0188afaf6d594d",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "eb21ae9dcd2e",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "qntx/bot",
+      "commit": "a1481027f5e05e62db6f92e179a33d34ac92b669",
+      "stars": 572,
+      "monorepo": true,
+      "script_hash": "0ef82b2b9040",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "qntx/nostr",
+      "commit": "2d00a6073e46b243d0271836e63afa4c5d90b611",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "19995d34fe83",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "qntx/sh",
+      "commit": "fe91877090a495199b19766d91f40fcc4ce444a2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "f905562ff88e",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "Quackzoer/nix-homelab-tui-manager",
+      "commit": "94cecd26e23634557c974d0beefec626bc719ad5",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "eeee89e79b29",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "quantavil/userscript",
+      "commit": "6c37b4b8d5bfb6ae4da985a101f5ebc3debbbffa",
+      "stars": 14
+    },
+    {
+      "repo": "QuarticCat/detypify",
+      "commit": "2ca4f8a16f957a379064bfa41017af0fe9da0a78",
+      "stars": 267,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "r-near/zorsh",
+      "commit": "fcf6c40f85f81a26d79a7d39ac5d5b6cbe95d88b",
+      "stars": 14,
+      "monorepo": true,
+      "script_hash": "66976b2ab8b7",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "r1nzai/Zen",
+      "commit": "78fbeac20edd5a19ed3a213e9b6f90e568815b9f",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "822b3f630491"
+    },
+    {
+      "repo": "raisiqueira/taipa",
+      "commit": "a211a40da92d17fe49fd69296788949a670255aa",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "767ac53b2f37",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "rajzik/effect-rpc-experiment",
+      "commit": "6cc78b10022f2a2432a0971d157706ec992d87f6",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "c34d592b8daa",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Rawknee-69/SPEG",
+      "commit": "cab5340f4237017bb028b88e4d17a0882a53cc73",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "73cea9a9307d",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "raylee-ai/lancer",
+      "commit": "5ed731d7095c9a7d81f09274db81d18302169d8a",
+      "stars": 376,
+      "monorepo": true,
+      "script_hash": "1723a65fb82f",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "commit": "0491111711a1209a4af04e6d1b98a8e6854aaf80",
+      "stars": 46141,
+      "monorepo": true,
+      "script_hash": "412f34b9f52f"
+    },
+    {
+      "repo": "ReasonTracker/reason-tracker",
+      "commit": "c44ba83a4b2b5833732c582b8b8f2a7bfe5a9964",
+      "stars": 1
+    },
+    {
+      "repo": "release-drafter/release-drafter",
+      "commit": "14c0a010ddbb24b9c662346e3fb35450d31638a7",
+      "stars": 3957,
+      "monorepo": true,
+      "script_hash": "983e8ca25ce9",
+      "signals": [
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "remoodle/heresy",
+      "commit": "76370f8fb10679665035b5117d683929be62bb5e",
+      "stars": 37,
+      "monorepo": true,
+      "script_hash": "fd189932db85",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ri8wr0ng/raee",
+      "commit": "352b99dab418d3e13343c986e0b9b50064b3e0f6",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "d8ff20cfab3f",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "RJiazhen/learn-by-diff",
+      "commit": "385b8ac874637a8052a9e3a3a5d66cb2412db604",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "30b211be9d9e",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "RNGesus/make-an-agent",
+      "commit": "1f4a5b60d3ef5c04b0dcf2838f5803cc4903902a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "c0bf9b3175f6",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "robertf224/party-stack",
+      "commit": "641ea4f35776358c3898497952b16b29a21483c0",
+      "stars": 2,
+      "monorepo": true,
+      "signals": [
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "RobinSartini/EventsHub",
+      "commit": "b4a58966c39ba1697b3064b0e96f3c5e164e154a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "3d9184c77b23",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "Rocktown-Labs/deadpartymedia",
+      "commit": "930ba787f73f4c5f8c54d28e8ef18a9002e09339",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "ed0e16a86299"
+    },
+    {
+      "repo": "rokartur/rokartur",
+      "commit": "44b2e07399d5a1f14b63cae17fd82abef165361e",
+      "stars": 0,
+      "script_hash": "1db7b638c8a8"
+    },
+    {
+      "repo": "rokobuljan/xode",
+      "commit": "3267668901d49f9a5a6c56119ca23f0c9f951cf9",
+      "stars": 1,
+      "script_hash": "3f5fe949577d"
+    },
+    {
+      "repo": "rollipop-dev/rollipop",
+      "commit": "858bd9b2c7944155915e6e8720976c7b5bea366e",
+      "stars": 238,
+      "monorepo": true,
+      "script_hash": "58b3309e6499"
+    },
+    {
+      "repo": "rtomrud/cos-similarity",
+      "commit": "e09fca4f6c90c149adde2db7c49e3ced1a1cfefe",
+      "stars": 8,
+      "script_hash": "55657ead07d8",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "rvcas/fake-app",
+      "commit": "16e57de18a67e650a8ea2b942d0daeb860a4c35f",
+      "stars": 0,
+      "script_hash": "f260439bb7b4"
+    },
+    {
+      "repo": "ryanyogan/fizzy-mcp",
+      "commit": "b82e05da54503078448bc2f8b63dc2fc2ef5f6d8",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "5575697ad1ff",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "rycont/dalbit-yaksok",
+      "commit": "2d80c9312065e3aed0e3b08e2715a097ba0a475d",
+      "stars": 41,
+      "monorepo": true,
+      "script_hash": "40bf373dac1f",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "RyutaroYako/loopcraft",
+      "commit": "5ec8742e78c496d7d6e667846896da61494951cb",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "saasyland/saasyland.com",
+      "commit": "c80b51a95501b276fdf7c38ba2f4454929e7f99e",
+      "stars": 442,
+      "script_hash": "c357cbac1e15"
+    },
+    {
+      "repo": "saileshbro/supabase-template",
+      "commit": "71765eceedc0656a384202fb880207d095bdf992",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "39be2fa7b808",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "sakura-flutter/tampermonkey-scripts",
+      "commit": "1fe516ad89014d1d82952a8a5ad90b8fdd2d62e7",
+      "stars": 93,
+      "monorepo": true,
+      "script_hash": "e6d99c2ffc52",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "saldisucipto/solve-cms",
+      "commit": "f6a574fee78acd7c46ea8bc020a4ece67088d59c",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "45f976b02f4f"
+    },
+    {
+      "repo": "Salnika/omnimod",
+      "commit": "003571169cbb56cba16ba5ba4c9b2b7f0b235812",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "3a7ded4b59fb",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "sammccord/solid-pixi",
+      "commit": "edf81b8cc7737ab22dda7043a2b17dc854aaeb5b",
+      "stars": 50,
+      "monorepo": true,
+      "script_hash": "7499a757fb5f",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "sampotts/plyr",
+      "commit": "65270c968138cd89fc253156313b31e20e005a51",
+      "stars": 29977,
+      "monorepo": true,
+      "script_hash": "e42257fcf9d6"
+    },
+    {
+      "repo": "samyakkkk/flow",
+      "commit": "f7094422350951773d703828df371dad94877980",
+      "stars": 75,
+      "monorepo": true,
+      "script_hash": "ef27e5f22ba5",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "sanztheo/t3code",
+      "commit": "988ac15e71a18bcb959a5bf071e9d328a6040449",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "10e1505f7e99",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "sargunv/maplibre-plugins",
+      "commit": "6ec0797b0aef8aec91071152f76f1c3f7ff9e09d",
+      "stars": 0,
+      "monorepo": true
+    },
+    {
+      "repo": "scatool/exscalibur",
+      "commit": "9fa6e26199a8a268cf81d783f4b3d56a2ce0159e",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "be8d911ce1d1",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "schummar/schummar-translate",
+      "commit": "91065f8fe71f2ad8ea7dd4d8d1db61e986c52439",
+      "stars": 135,
+      "monorepo": true,
+      "script_hash": "fa5aad11eac2",
+      "signals": [
+        "advanced_cli",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ScientFactory/scient-desktop",
+      "commit": "6250a330aebf65b665e4b011d62daf16a8ed33cb",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "dcd50f79f836",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "ScobarDen/family-hub",
+      "commit": "1661520f836f74eee1408ed568cb96a91ad0d484",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Sdju/feod",
+      "commit": "62af0c6dfd667786bee7c82a501fa0b8e9ac3f08",
+      "stars": 40,
+      "monorepo": true,
+      "script_hash": "97835c81b7a3"
+    },
+    {
+      "repo": "seedcord/seedcord",
+      "commit": "842a6d8db5f69d8ab37b06a0ed440a0d38b4506a",
+      "stars": 36,
+      "monorepo": true,
+      "script_hash": "8c0005b3ab94",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Seeridia/tokenc",
+      "commit": "f8e2477b59a54d7585f0fa1725b130d6dc20accf",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "974f413efb0b",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "SegaraRai/lingui-for",
+      "commit": "7459ce094ed44834626864e65609d8dcf8462c74",
+      "stars": 7,
+      "monorepo": true,
+      "script_hash": "96d0a4e9e468",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "SegaraRai/stillwind",
+      "commit": "0c332f1e073da2f8cb977c56b63df276653f2564",
+      "stars": 2,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "selemondev/spark-ui",
+      "commit": "3ce7a0788445fb3662fe30c90c00c8de20975af1",
+      "stars": 633,
+      "monorepo": true,
+      "script_hash": "0ab020bbf0fe"
+    },
+    {
+      "repo": "sergiodxa/monorepo",
+      "commit": "f799967d0da84ae21f19d527b62bb16dd481b8d5",
+      "stars": 18,
+      "monorepo": true,
+      "script_hash": "428adf605e68",
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "serveroshq/panel",
+      "commit": "a1461a3184f4a2cb825a523baff21de921c12f6c",
+      "stars": 1241,
+      "script_hash": "53cbb1ac99af"
+    },
+    {
+      "repo": "SFTtech/abrechnung",
+      "commit": "b7e95fe037589be20ed7e0d6131e427814654fee",
+      "stars": 207,
+      "monorepo": true
+    },
+    {
+      "repo": "shedflare/shedflare",
+      "commit": "0d1d91dcd5c1ce5e90516bf945fe9e241461c74f",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "240182a9e25d"
+    },
+    {
+      "repo": "shehryaur/Vexo-MacApp",
+      "commit": "5c26882a557a82558357c2398e8b7f2872f8c457",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "cf88e0b638fe",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "shenef/tqsubs",
+      "commit": "ed7e3a494fbb29ab5d8bc29612be87b15eec5a4d",
+      "stars": 0,
+      "script_hash": "3f5fe949577d"
+    },
+    {
+      "repo": "shiguredo/media-processors",
+      "commit": "8f7f2afeca1ba4140171611209c5bac36cbe595f",
+      "stars": 101,
+      "monorepo": true,
+      "script_hash": "18eee24c9785",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "shirazkn/z3code",
+      "commit": "50736b1358e4f1d26eef131a788ecae320211067",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "a091f9e07ce0",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "ShIroRRen/ShiroSU-CN",
+      "commit": "848fd672d582242c3fe2c9ee2fe7ee83517a2c7a",
+      "stars": 80
+    },
+    {
+      "repo": "shuntaka9576/agentoast",
+      "commit": "a98bdbc6362b688bffebad33b889ec018cbeff11",
+      "stars": 28,
+      "script_hash": "d8de167a6c61"
+    },
+    {
+      "repo": "simon04/bldrwnsch",
+      "commit": "c6f8bf806f152a1da2ca2bebf5680eaad9b07988",
+      "stars": 7,
+      "script_hash": "514875412d43"
+    },
+    {
+      "repo": "simon04/locator-tool",
+      "commit": "68db78bf51110b441d89c20142af34e22a56a82c",
+      "stars": 36,
+      "script_hash": "d1faed65fbe0"
+    },
+    {
+      "repo": "simon04/tyrolean-map",
+      "commit": "f004896e62e2f39e7031434d5225664a6dc5d8b5",
+      "stars": 10,
+      "script_hash": "be65cef73a14",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "simoncrypta/rwgql",
+      "commit": "1b4746667055446a23d9d861a363b2fc3fe641e6",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "skanehira/chatbook",
+      "commit": "9a2ba5581075d141aa2c72ad951bee18b66fdb6e",
+      "stars": 107,
+      "monorepo": true,
+      "script_hash": "e778918bd8c9"
+    },
+    {
+      "repo": "skild-ai/steel-webgpu",
+      "commit": "70bd1b69e769a0c4fb5e2d0a64812163458b06ea",
+      "stars": 27,
+      "monorepo": true,
+      "script_hash": "1d94aff4a737",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "skiniks/react-native-shiki-engine",
+      "commit": "5ff08f60757217383cb9250b6d85c0a6dccca897",
+      "stars": 85,
+      "monorepo": true,
+      "script_hash": "c13b258a7eb9"
+    },
+    {
+      "repo": "skmayya1/ares-code",
+      "commit": "86bf6909c76a57cc1b09c9ce200a472057cd2625",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "cc4495e993cd",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "slkiser/opencode-quota",
+      "commit": "34b7e779055008eda94ffe18cb154ac9e820d92b",
+      "stars": 1172,
+      "script_hash": "34f141788e81"
+    },
+    {
+      "repo": "smorimoto/rescript-videojs-example",
+      "commit": "d3b6400a83332934cd2c32735baf3da1e4263c63",
+      "stars": 19,
+      "script_hash": "28410b088dc1"
+    },
+    {
+      "repo": "snailium/llama.cpp-sycl-intel-b70",
+      "commit": "4755a41f431599b7646fd8d0767c86f25673eeac",
+      "stars": 12
+    },
+    {
+      "repo": "soartec-lab/prisma-strong-migrations",
+      "commit": "5563c0d487ab2f79e45f85f0dc6cf1bafa640b8a",
+      "stars": 13,
+      "monorepo": true,
+      "script_hash": "a507e1636f68"
+    },
+    {
+      "repo": "soybeanjs/soybean-admin-antd",
+      "commit": "9e29c85541d85dcd55a596614697b80589ba18c4",
+      "stars": 437,
+      "monorepo": true,
+      "script_hash": "210df8109b2c"
+    },
+    {
+      "repo": "soybeanjs/soybean-admin-docs",
+      "commit": "885cd509968999c469ea47be6aa270ba360d5f51",
+      "stars": 85,
+      "script_hash": "1d3c8d9a3ea2"
+    },
+    {
+      "repo": "soybeanjs/ubean",
+      "commit": "4b65b0b7e88748d025ff505e4b169039417625a8",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "ca116f49a003"
+    },
+    {
+      "repo": "sparky-ai-code/Sparky",
+      "commit": "f5091508c6d403889e9e13a791b084d39298bbd4",
+      "stars": 6,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "Specy/asm-editor",
+      "commit": "c68dacb6ce0583fa7d3681750239e05d20957410",
+      "stars": 408,
+      "monorepo": true,
+      "script_hash": "5fc956c00c27",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "spences10/claude-skills-cli",
+      "commit": "b7124272aaebd008ba422e98df6b8445796cc6ff",
+      "stars": 88,
+      "script_hash": "a2f8ef06e6f7"
+    },
+    {
+      "repo": "spences10/mcp-omnisearch",
+      "commit": "f215fcbc95bbe2a1e098b157bf39eb5e99e68a15",
+      "stars": 359,
+      "script_hash": "d158072e3a30"
+    },
+    {
+      "repo": "spences10/mcp-sequentialthinking-tools",
+      "commit": "2d1107c48dea45955ca1197d1fb508a5628218b1",
+      "stars": 587,
+      "script_hash": "af324848c157"
+    },
+    {
+      "repo": "spences10/mcp-turso-cloud",
+      "commit": "8869837eaa3a7b030f3994d63ed23a4aa92d0522",
+      "stars": 18,
+      "monorepo": true,
+      "script_hash": "9505cc1ae0ef"
+    },
+    {
+      "repo": "spences10/mcp-wsl-exec",
+      "commit": "46192c0aea41128d91d35df51881e933d0a5a3e2",
+      "stars": 26,
+      "script_hash": "909850157385"
+    },
+    {
+      "repo": "spences10/my-pi",
+      "commit": "1a4fccd13ee0d4c5da393052402e00332e2f127b",
+      "stars": 141,
+      "monorepo": true,
+      "script_hash": "7c6b3c04bb54"
+    },
+    {
+      "repo": "spences10/svelte-claude-skills",
+      "commit": "71bce56768d7dc35c58bd16a0588f4c97d05dfb6",
+      "stars": 217,
+      "script_hash": "1ab9423abe80"
+    },
+    {
+      "repo": "SphericalKat/katbin",
+      "commit": "4a582769b0af1cf1ad2a159e82b26a94d5e27d2a",
+      "stars": 213,
+      "script_hash": "79f85abc2476"
+    },
+    {
+      "repo": "spirokai/OVRLEY",
+      "commit": "474508c34146ac5c2f6d4257f03dc95d06ed2388",
+      "stars": 61,
+      "monorepo": true,
+      "script_hash": "c212401b999a"
+    },
+    {
+      "repo": "srmdn/t3code-custom",
+      "commit": "66d104258dfba1a817df8995d1055c241611d200",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "df5a4a7c8296",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "ssecd/jkn",
+      "commit": "17d46623b57029071bd1f51f4d7c5b36e1aefc86",
+      "stars": 65,
+      "script_hash": "3e7c94c04d8d"
+    },
+    {
+      "repo": "staraepp/polaris",
+      "commit": "7a7f9892f88ab36e95dd60737eb82c820e91434a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "270fb20d0860",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "StevenMatchett/t3tui",
+      "commit": "39b008bd607f8cb27d0ae533c616025191409427",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "acd70f30accb",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "storybookjs/labs",
+      "commit": "f363045c837c9af0d3969aeb7c6ea2d28cd4afac",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "caaa08605e27",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "streamify-one/ancher-agent-skills",
+      "commit": "61067b09d79f49b74f77af8e0239afb68ba55b56",
+      "stars": 1,
+      "script_hash": "7b16d64ea675"
+    },
+    {
+      "repo": "Subway-Builder-Modded/monorepo",
+      "commit": "605855ec1c225c4b73aca16582c23e70864e8587",
+      "stars": 15,
+      "monorepo": true,
+      "script_hash": "870706e5ea3b"
+    },
+    {
+      "repo": "supabitapp/supaterm",
+      "commit": "2716375c4b411d68358f2ef10409aa9302d68f52",
+      "stars": 14,
+      "monorepo": true,
+      "script_hash": "8c01c0275379",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "sushichan044/kg",
+      "commit": "1f871d3b3431f28ce9d67a1566ffb4b63a9c772b",
+      "stars": 1,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/calendar",
+      "commit": "d0f109060fd1e52d859ec70788d865c216ede978",
+      "stars": 62,
+      "monorepo": true,
+      "script_hash": "277ac20b2e4c",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/comments",
+      "commit": "0f2dea435e28811abc3104f6b2558698d904ef3a",
+      "stars": 12,
+      "monorepo": true,
+      "script_hash": "f0c3b2b29c93",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/core",
+      "commit": "11fc3960be0674785e5f3fd68ccdd44378fcc8a8",
+      "stars": 274,
+      "monorepo": true,
+      "script_hash": "c30a06653f62",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/editor",
+      "commit": "456fbbcbda9c5ea42a54c6bb7d8cfeb546424ba6",
+      "stars": 36,
+      "monorepo": true,
+      "script_hash": "29cc97fe6e9f",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/filter",
+      "commit": "43e8acdfde8a90582af3b073759a6e27a1992657",
+      "stars": 60,
+      "monorepo": true,
+      "script_hash": "75d6649a32cc",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/gantt",
+      "commit": "b566161c2870c959b063e451a174649e973b171c",
+      "stars": 263,
+      "monorepo": true,
+      "script_hash": "a96bcea5e85c",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/grid",
+      "commit": "181cb40404c20d10043eedd930244a2abb14f68e",
+      "stars": 229,
+      "monorepo": true,
+      "script_hash": "5a5d16a1ef9d",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/menu",
+      "commit": "7bff4fba670e315d31ae54f7105d3dfd7cddef54",
+      "stars": 32,
+      "monorepo": true,
+      "script_hash": "8aca00f339e2",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/tasklist",
+      "commit": "60e4f20517ba9483ffc3dc1bb1a33d6e8c8fa955",
+      "stars": 16,
+      "monorepo": true,
+      "script_hash": "1966bc09a881",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/toolbar",
+      "commit": "e72da6fc442b020afc367a24104bb588c0e4265c",
+      "stars": 31,
+      "monorepo": true,
+      "script_hash": "fc7e3ab6b452",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "svar-widgets/uploader",
+      "commit": "5a427fd1e46f1f83dbe8800c63f5fea7f31a2712",
+      "stars": 26,
+      "monorepo": true,
+      "script_hash": "482696000d0d",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "syumai/void-docs-ja-unofficial",
+      "commit": "a59b95f1040e58fe06234500da2c8d9803578466",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "edf786f8c627",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "szebest/taitube-platform",
+      "commit": "f82de3bce0ce8ff613da725d3c5c8cc42c123a6b",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "932ee56ae157",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tabtab-dev/ui",
+      "commit": "f6f40f15b79baa4162be71d0d35c8c6cacab1702",
+      "stars": 124,
+      "monorepo": true,
+      "script_hash": "e139574188d5",
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "tago-io/custom-widget",
+      "commit": "986b18c55d5009f15e1abcee671217cadd207734",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "2689aa9e34f8"
+    },
+    {
+      "repo": "tai-kun/unikvs",
+      "commit": "1c215dbc6c876fc0058b5f3d462e2151e6344a9a",
+      "stars": 1,
+      "monorepo": true
+    },
+    {
+      "repo": "tani/skkmonkey",
+      "commit": "030c22f1878ed5d8dfead6f2b9addf8cd141aa22",
+      "stars": 13,
+      "script_hash": "32060f511575",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tarik02/aperture",
+      "commit": "86f04df4675b6f5d444db36bfb272293e4667ec6",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "d48e00aea6ef"
+    },
+    {
+      "repo": "taskylizard/kanikou",
+      "commit": "2565441ffe89d4cae4d52dcc1d142b6b5e29506a",
+      "stars": 11,
+      "monorepo": true,
+      "script_hash": "e4d2ab4f5fde",
+      "signals": [
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tatar08/DEVKRAFT",
+      "commit": "c6d8ba34e0c8ce2cc336570f0873dfe38e3e3a15",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ed393e832420",
+      "signals": [
+        "advanced_cli",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "tedix-hq/tedix",
+      "commit": "914292c0a454af80433f00dba54fcb6bf89a4d39",
+      "stars": 47,
+      "monorepo": true,
+      "script_hash": "aa9301e5754d",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "teknologi-umum/flourite",
+      "commit": "6f65d2925c7ecd9aa127164ae40b42ddd00d66e5",
+      "stars": 45,
+      "script_hash": "9542d193e78b"
+    },
+    {
+      "repo": "telemetry-dev/telemetry",
+      "commit": "8d4654c7d3190ee399eb1b37500913b0ec29da90",
+      "stars": 38,
+      "monorepo": true,
+      "script_hash": "ae7623cd3647",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Tencent/cherry-markdown",
+      "commit": "c611a2ac0f5f872548ad18bc043f4bdddd594773",
+      "stars": 4937,
+      "monorepo": true,
+      "script_hash": "78ebfa80c05e",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "teppyboy/hoborouter",
+      "commit": "f202fe88f5ddd3af6c2edfdd711294683889c700",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "2f24e589afea",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "textcortex/spritz",
+      "commit": "1f01781dd54bd6e3572fb06218e143652e324190",
+      "stars": 113
+    },
+    {
+      "repo": "thasmo/croissant-coffee-website",
+      "commit": "29a492be91a5071d2b672b6efa3453a0c8a6d8ee",
+      "stars": 0,
+      "script_hash": "002100703bec"
+    },
+    {
+      "repo": "thaz-collective/ui-starter",
+      "commit": "a75ace0c4dc34f63d7eb4151b320439429ea5f9f",
+      "stars": 0,
+      "script_hash": "c1bdbc12ee19",
+      "signals": [
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "thbappy7706/milestora",
+      "commit": "80c6f531351c2091e623dd152be41b16fc437f78",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "0346769ce358"
+    },
+    {
+      "repo": "the-agentic-company/openfactory",
+      "commit": "bf4ee7d2f0269912a089e0b24c32baebfa3ba8fb",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "3133a8bff8d2",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "TheAlexLichter/wiktapi.dev",
+      "commit": "1aad6d17d8b2d9e7ae4853f0dcd0b3e4a692a84a",
+      "stars": 16,
+      "monorepo": true,
+      "script_hash": "4dfce59b3269",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "thedannywahl/pantoken",
+      "commit": "c13891c1df70c824195621798d72d8b024433f72",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "94eb6e2a8e0a",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "TheFourClovers/prg05-Praktijkopdracht",
+      "commit": "c46f9faec7d330c55b79f73509f2ac08ce121218",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "0346769ce358"
+    },
+    {
+      "repo": "TheNando/omnium",
+      "commit": "0c58630143217d088487dead7cd11abf1b589999",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "theswerd/aicode",
+      "commit": "d2f9f9bcb19f9e13d18b49134521b8981daee216",
+      "stars": 6,
+      "script_hash": "5fdd6f3b099a"
+    },
+    {
+      "repo": "ThiagoDSMarcelino/e-commerce",
+      "commit": "df92281549fb195c3ac1de9d96a60a6c561d7207",
+      "stars": 0
+    },
+    {
+      "repo": "thomasbrugman/crate",
+      "commit": "f293ccf3eb275b7b068bc7a2dc52a7c00c3e8abb",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ba99ade6e7f5",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "thomasfosterau/effect-richtext",
+      "commit": "f88df38d484431a99d78ea598f9e3963038b2fc9",
+      "stars": 1,
+      "signals": [
+        "cache_ci",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "thoriqakbar0/leslie",
+      "commit": "512e495f746c1caec405d01d59aad9741430764d",
+      "stars": 0,
+      "script_hash": "d27a61191402"
+    },
+    {
+      "repo": "tiara-stack/tiara-stack",
+      "commit": "d276da88ac10ed13c88f825ed6d6bf7783527bb4",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "45543b43bbaf",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "timmyy123/LLM-Hub",
+      "commit": "9b1dd41850390933375a422057685078a41e3e05",
+      "stars": 669
+    },
+    {
+      "repo": "timscodebase/trader-term",
+      "commit": "b056d87ca38dbad7150241a318c704bdc733ed31",
+      "stars": 0,
+      "script_hash": "114625c3bfb3"
+    },
+    {
+      "repo": "timwenx/my-dify",
+      "commit": "385282642f9cfe546bfced97a7d38857b555eae2",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "24fbd6226898",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tmt-ninja/tmt",
+      "commit": "d3622de2d8921c5b5cd7ab2eabc4ec28fba99e3f",
+      "stars": 14
+    },
+    {
+      "repo": "tobynguyen-works/oxim",
+      "commit": "bb6cb205d9d76cb366743c2f7ad9c5ded5512fab",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "f6ab7d9122fc",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "toolboxmd/chromeria",
+      "commit": "7ce8a2f094ba8ebf4fa8e982f003b43ca4616f17",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "8ef5469d0a41",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "torusresearch/eccrypto",
+      "commit": "98b34cf43402ec4267cb4e8cc50071947eed3fc0",
+      "stars": 9,
+      "script_hash": "777d4528ed5f"
+    },
+    {
+      "repo": "torusresearch/loglevel-sentry",
+      "commit": "9b32af06af1291af3ab71fcd9cfca4fab5379b4e",
+      "stars": 9,
+      "script_hash": "c8dff1f44060"
+    },
+    {
+      "repo": "TraderAlice/OpenAlice",
+      "commit": "b4e805f10beac98f7637c8449d324bad77abc5ad",
+      "stars": 7520,
+      "monorepo": true,
+      "script_hash": "1d4f09caa35e"
+    },
+    {
+      "repo": "tretuttle/quipu",
+      "commit": "4c61df38b43e37cacd730ccebe5e174d7edc6164",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "4a462d6526f5",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tsu-moe/tsu-stack",
+      "commit": "9ac885208177cb5cf56d795f61d7efd8d264ae11",
+      "stars": 134,
+      "monorepo": true,
+      "script_hash": "d2072e61354b",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tuliopc23/cardmaniacs-website",
+      "commit": "8acac33830622743d37de67625b87495eb2a3869",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ce459adde311",
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "tutur3u/platform",
+      "commit": "c78a02f7bb67d1fad4496fa55242410ef5defb5e",
+      "stars": 54,
+      "monorepo": true,
+      "script_hash": "a7d6e3644b56"
+    },
+    {
+      "repo": "TypeCellOS/BlockNote",
+      "commit": "87d8bef9ec45dfafe51e8ea9f45501ab5eec6029",
+      "stars": 10411,
+      "monorepo": true,
+      "script_hash": "b5983925a29e",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ubugeeei-prod/corsa-bind",
+      "commit": "b4c92bc472050cc4d68366912eeb9ce0f4b4f41a",
+      "stars": 66,
+      "monorepo": true,
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ubugeeei-prod/ox-content",
+      "commit": "ec06d7764f14446846127aef53e347a99d07c2bb",
+      "stars": 260,
+      "monorepo": true,
+      "script_hash": "5c9725a75ee2",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ubugeeei-prod/vize",
+      "commit": "1477bbe28d645950dd69190796fd9ac39e4c3937",
+      "stars": 951,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "uebelack/screegen",
+      "commit": "550419833ad53a3da1cfb6851435ee49ef80beb9",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "549e1217c1ea"
+    },
+    {
+      "repo": "ueberdosis/tiptap",
+      "commit": "2c8be05d9996feaaca0cae8595681a56b6061fb7",
+      "stars": 39146,
+      "monorepo": true,
+      "script_hash": "0b1b3429da2b",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "uinaf/design",
+      "commit": "659a26b2868dc01229452d9b2d563cff1357dfb9",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "25858c6b505f",
+      "signals": [
+        "cache_default_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "UlloaSP/q",
+      "commit": "ffc85378fa050a4d5e91a27ea0375baeececb8b1",
+      "stars": 1,
+      "script_hash": "a5919a471cf5"
+    },
+    {
+      "repo": "UnDuoMe/unduo.me",
+      "commit": "5ce7f65e6332ddb4bd9c9480cb43095ec0b1c5d9",
+      "stars": 4,
+      "monorepo": true,
+      "script_hash": "00835320ae7e",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "unplugin/unplugin-turbo-console",
+      "commit": "5774ce22675ecc5cb443df2c39996154fea374dc",
+      "stars": 711,
+      "monorepo": true,
+      "script_hash": "90a03c4bfd70",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "unrs/unrs-resolver",
+      "commit": "d4c0bed02c286f33e3cc65b9a964ba6e480e565b",
+      "stars": 89,
+      "monorepo": true,
+      "script_hash": "3135dad568d1"
+    },
+    {
+      "repo": "uripper/reading-schedule",
+      "commit": "1499a65a49f475969269b4ec61d92d7f49b3bebd",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "01a016ecde75",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "urjitc/forkin",
+      "commit": "da8f0082e955b0b446912109139acb06e928571a",
+      "stars": 0,
+      "script_hash": "a4e7576f0538"
+    },
+    {
+      "repo": "urth-inc/three-html-panel",
+      "commit": "bf15f1bfa472aa9eccf83e53c39b55ff82e170d4",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "b5870547c5b8",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "varandrew/moor",
+      "commit": "4ebaa8657b186aca47f8bf2a35a906a2affa44ea",
+      "stars": 164,
+      "monorepo": true,
+      "script_hash": "2e02847c4c1d"
+    },
+    {
+      "repo": "varletjs/axle",
+      "commit": "4ad3c10ca4647cca08fc8fb6c7b194b25dd85446",
+      "stars": 120,
+      "script_hash": "c6eca59e4ceb"
+    },
+    {
+      "repo": "varletjs/varlet",
+      "commit": "22cf37f11ac387877f5e36294f4e3fb377528bd1",
+      "stars": 5343,
+      "monorepo": true,
+      "script_hash": "e4ec887f9865"
+    },
+    {
+      "repo": "velocitykode/velocity-template-react",
+      "commit": "0b6fceef1105c16ba6af3d96695f585ce38e4793",
+      "stars": 0,
+      "script_hash": "ddb2bd82ff3f"
+    },
+    {
+      "repo": "vesper-shop/my-profile",
+      "commit": "38ced645c1e80b4ce41df7abdeb1333296d873a1",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "2bb9c7cc70a9"
+    },
+    {
+      "repo": "videojs/video.js",
+      "commit": "47084ec46f249ad5c26f5572ed3986e6f376febe",
+      "stars": 40262,
+      "monorepo": true,
+      "script_hash": "99e9df8acaaf",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "VihangaPankaja/zip-image-viewer",
+      "commit": "1f6facae5583a7019249246f99c43e909069b10d",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "69342e5277f8",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "vinayakkulkarni/v-rating",
+      "commit": "2c1009a0a9e68d8e9602963e041333ae43f9d6ce",
+      "stars": 49,
+      "monorepo": true,
+      "script_hash": "bf5dce2434bd"
+    },
+    {
+      "repo": "VinkyDev/vibestart",
+      "commit": "f4abb80ad5fe3043f7e0cace534a06c4f6695716",
+      "stars": 305,
+      "monorepo": true,
+      "script_hash": "928d407f0fea",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "vite-hub/vitehub",
+      "commit": "094bc17f2e0e343a07b1e85def5a6c9b5e01a71f",
+      "stars": 36,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "vjeux/video-editor",
+      "commit": "29864bc14e5b52836b7fde9e1ad1e6e5a66cd9ed",
+      "stars": 150,
+      "script_hash": "c5b3b6bd6dba"
+    },
+    {
+      "repo": "vkramar-dev/dev-portal",
+      "commit": "f3a3f35410740c6f65d990080e817ca16436a9b6",
+      "stars": 0
+    },
+    {
+      "repo": "vladzima/kodeck",
+      "commit": "d0da4600c85b4f2f45f96ce4734cc57fee9c6588",
+      "stars": 45,
+      "monorepo": true,
+      "script_hash": "e8926bda7321",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "void-sdk/void",
+      "commit": "c859bde34200aef9bb5d18c93322bbd58a11a528",
+      "stars": 158,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "voidhashcom/lensflare",
+      "commit": "676e98866027c1ae5038a690fa6e600c2651f17b",
+      "stars": 100,
+      "monorepo": true,
+      "script_hash": "697445151974",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/oxc-angular-compiler",
+      "commit": "567993b7c49c763107a70bc7b5987c775a4d3057",
+      "stars": 251,
+      "monorepo": true,
+      "script_hash": "cc7806185e4e",
+      "signals": [
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/setup-vp",
+      "commit": "d8e29f01f17e04e09bd3170a2ef7c6ba91ec5ae4",
+      "stars": 132,
+      "script_hash": "4ffca83c82dc",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/vibe-dashboard",
+      "commit": "ff6de6ef8a5b5a3004bad7239fbb0dedc2058160",
+      "stars": 71,
+      "monorepo": true,
+      "script_hash": "1c1de295fd5b",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/vite-plus",
+      "commit": "b3b8f24d2118fb4a20e357624b90e4fb53d34234",
+      "stars": 6669,
+      "monorepo": true,
+      "script_hash": "816f5e10707d",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/vite-plus-remote-cache-cloudflare",
+      "commit": "058b9d3d9c07ba6df6bd4fe2c1feec29215610c8",
+      "stars": 15,
+      "monorepo": true,
+      "script_hash": "a43e9a6111eb",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "voidzero-dev/vite-task",
+      "commit": "f0501d3f681836179cf2e6dfc0737ebf16b4f35c",
+      "stars": 492,
+      "monorepo": true
+    },
+    {
+      "repo": "vojty/feather-gb",
+      "commit": "2338ac74421e010bc60a35f85f2cb2a00053d3b0",
+      "stars": 21,
+      "script_hash": "58c6c28b8276"
+    },
+    {
+      "repo": "vuejs-ai/vue-tui",
+      "commit": "acd6deaeb043cc082db6c35a27b9d9ba11466e1c",
+      "stars": 371,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "vuejs/devtools",
+      "commit": "a032182f0e4275ced201138027a10c147b321082",
+      "stars": 2950,
+      "monorepo": true,
+      "script_hash": "ceba4420b80b"
+    },
+    {
+      "repo": "vulkanojs/vulkano",
+      "commit": "924a689797ebdd254b96afd4a1e36285a8454360",
+      "stars": 17,
+      "script_hash": "24073dfb3c03"
+    },
+    {
+      "repo": "VV01T3K/vitask",
+      "commit": "6e3b8549a7ca9f651bdb778e32e9e46b2f98a324",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "64040c3471e1",
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "walterlow/freecut",
+      "commit": "4d73d5a2d63b18971af9779bb6e02ec021afa0db",
+      "stars": 2370,
+      "script_hash": "15a4b22dbc04",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "wangshuhao-dev/baton-stack",
+      "commit": "76e62d64737d9d40e721d6dde975d6dc33d49bb6",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "warp-oss-org/subspace",
+      "commit": "87e5e646a90a0bf33e892939c3cbb940060cfe02",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "7a2d8d229c7c"
+    },
+    {
+      "repo": "WatsonC-hub/sensor_admin",
+      "commit": "f97c727eddc789b28f7967526f81106bc37831e6",
+      "stars": 1,
+      "script_hash": "9fea4efcd6f7",
+      "signals": [
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "Weaverse/public-test-theme",
+      "commit": "c4739b75fa9e11ec42513fa449d9dcb844ecb74c",
+      "stars": 0,
+      "script_hash": "5eaf6c1a170b"
+    },
+    {
+      "repo": "Web3Auth/sign-in-with-web3",
+      "commit": "a45c3d19abadb5e0e408fe5e466c79dac8fce338",
+      "stars": 39,
+      "script_hash": "b12118a9c570"
+    },
+    {
+      "repo": "webrune-tim/The-Autonomy-Protocol",
+      "commit": "55d473a76eb2b5359d03c5d46fefaa93c10086cc",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "3e1df8561025",
+      "signals": [
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "wevm/abitype",
+      "commit": "980d4410fe9b562487cb6ac93382f07404087180",
+      "stars": 552,
+      "monorepo": true,
+      "script_hash": "755031955f11"
+    },
+    {
+      "repo": "wevm/frog",
+      "commit": "909778cc55b8539652e742ff10b7ba300c3e2478",
+      "stars": 267,
+      "monorepo": true,
+      "script_hash": "ceea8e5c7b93"
+    },
+    {
+      "repo": "wevm/zile",
+      "commit": "dfd94ef675d24159a439f2749e628eaf9b01eb3a",
+      "stars": 61,
+      "script_hash": "318ab103a378"
+    },
+    {
+      "repo": "wilfriedago/tigerbeetle-platform",
+      "commit": "ed250500b1fbe1cd94b1442c728eb4ed1c7c8e38",
+      "stars": 0,
+      "monorepo": true
+    },
+    {
+      "repo": "wirtzdan/website",
+      "commit": "801895d65c11de407d15573771453c9115c39bd8",
+      "stars": 549,
+      "script_hash": "a220c8ff8a13"
+    },
+    {
+      "repo": "withAutograph/arrusted-development",
+      "commit": "af78a6a103e4909bb662ba5309911145c6dce0bc",
+      "stars": 0,
+      "monorepo": true
+    },
+    {
+      "repo": "wobsoriano/lexical-vue",
+      "commit": "c07a8d75569033b5e53214df97ff94e341792cc3",
+      "stars": 362,
+      "monorepo": true,
+      "signals": [
+        "cache_default_on",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "wobsoriano/trpc-nuxt",
+      "commit": "a9d55c9560c10ce444a98461dc1a6d84cccbc751",
+      "stars": 779,
+      "monorepo": true,
+      "script_hash": "44cacd05a2a5",
+      "signals": [
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "wobsoriano/vitest-canvas-mock",
+      "commit": "65d9459dd14ac1a2bcabe3f311058a4ee50a3028",
+      "stars": 70,
+      "script_hash": "647a0d9a64fe",
+      "signals": [
+        "cache_ci",
+        "cache_default_on",
+        "cache_explicit_task",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "wogikaze/mouse-stats",
+      "commit": "e0fc94b18377cc1e9cb31a043af644a2631e0c5c",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "86d29558bddc"
+    },
+    {
+      "repo": "wolfiesch/omperator",
+      "commit": "23463bacaaa311de9ed0476e7254d76a2e9f9cd9",
+      "stars": 14,
+      "monorepo": true,
+      "script_hash": "7c804ac3ff79",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "xaviergonz/mobx-keystone",
+      "commit": "259bfa8bb6e20fde04d2f969e8c64a7828060c1a",
+      "stars": 629,
+      "monorepo": true,
+      "script_hash": "a50d893317be",
+      "signals": [
+        "advanced_cli",
+        "cache_default_on",
+        "cache_explicit_task",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "xobotyi/cc-foundry",
+      "commit": "e1892c68fd2fff142756cf27d85ccd58a25f9917",
+      "stars": 23,
+      "script_hash": "ca8036599fcf",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "xobotyi/scrollbar-width",
+      "commit": "dd7ab0b5fe28051cf6a0a6553d33b34e70ef6267",
+      "stars": 32,
+      "script_hash": "8768cd9b37ca",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "xtheeq/eris",
+      "commit": "3ba237d5bbc72bd6cadb26f86c0562cf42ecf0d3",
+      "stars": 0,
+      "monorepo": true,
+      "signals": [
+        "advanced_cli",
+        "cache_root_scripts",
+        "run_config"
+      ]
+    },
+    {
+      "repo": "yamayuski/5pla",
+      "commit": "2d13014bfeeba14badab3d60fc7762fe7a3eb39a",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "ab21632ab9b0",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "yangshun/front-end-interview-handbook",
+      "commit": "47082b374c4d33227e9d5b415c22cf82d1d5b93e",
+      "stars": 43999,
+      "monorepo": true,
+      "signals": [
+        "cache_default_on",
+        "depends_on",
+        "run_config",
+        "run_tasks"
+      ]
+    },
+    {
+      "repo": "yangshun/reclassify",
+      "commit": "3e9740380447a6ea8922a673567acc59e3a1fff8",
+      "stars": 84,
+      "monorepo": true,
+      "script_hash": "bfc1f0ee2644",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "yangshun/teenycode",
+      "commit": "e0444fa4a966d9cc9571973138e030dea85e94e3",
+      "stars": 103
+    },
+    {
+      "repo": "yangshun/ultrastorage",
+      "commit": "4b1599a39aa167fba5de11be8ca19de6a9964979",
+      "stars": 168,
+      "script_hash": "48fb3a52cc65"
+    },
+    {
+      "repo": "yangshun/yangshuntay.com",
+      "commit": "557679fa50a9ecefd4ba2d2031574f8cbb770e1d",
+      "stars": 17,
+      "monorepo": true,
+      "script_hash": "6cbd61e9937e",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "YasielCabrera/vetra-code",
+      "commit": "c61b00dfbc02f741295bdd4ac320dcb7a5edf67a",
+      "stars": 1,
+      "monorepo": true,
+      "script_hash": "e2b7cb060c51",
+      "signals": [
+        "advanced_cli",
+        "cache_cli",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "ycparak/kami",
+      "commit": "c06fee52ed20d10b54c58ecd4c21f75057b629f0",
+      "stars": 24,
+      "monorepo": true,
+      "script_hash": "5392c6db643e",
+      "signals": [
+        "advanced_cli"
+      ]
+    },
+    {
+      "repo": "YFGaia/dify-plus",
+      "commit": "3fa4ca3be5e9e5772952eba9cfa97f986149d218",
+      "stars": 2270,
+      "monorepo": true,
+      "script_hash": "9b17810cded4",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "yilanboy/docfunc",
+      "commit": "5755ea2c9420984a65845b3a36b4f6f8ce74eb1d",
+      "stars": 20
+    },
+    {
+      "repo": "yldm-tech/forma",
+      "commit": "f677a4558e5e7b540a9143f4c6b49c091ae31b0e",
+      "stars": 845,
+      "monorepo": true,
+      "script_hash": "de82528cb446",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "yocxy2/dify-oE8H",
+      "commit": "b12dcf216a89469da5e5c235af68a3f2d5fb2327",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "c17d0a4a4638",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "ypanagidis/t3code",
+      "commit": "8b819184d3d72f6edd274ed4601e195978645ff3",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "10e1505f7e99",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_cli",
+        "cache_explicit_task",
+        "cache_root_scripts",
+        "depends_on",
+        "run_config",
+        "run_tasks",
+        "simple_cli",
+        "t3_clone"
+      ]
+    },
+    {
+      "repo": "yuyinws/vitepress-plugin-group-icons",
+      "commit": "44edc6f62457ae6dc8c325debbc169a0da3ecdf9",
+      "stars": 183,
+      "monorepo": true,
+      "script_hash": "42bb0def04fc"
+    },
+    {
+      "repo": "zeroGrip/acreplay-telemetry",
+      "commit": "39234d21d0a60b6cbf9420d4f3e42f6fff3f21c9",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "b9e2256ed719"
+    },
+    {
+      "repo": "zfogg/ascii-chat",
+      "commit": "385d668185d7c48bd04ad1f5973f268a92a1280e",
+      "stars": 202,
+      "monorepo": true,
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "Zhangdroid/drever",
+      "commit": "30fc24511a19681465fe767617c70efef81ec416",
+      "stars": 3,
+      "monorepo": true,
+      "script_hash": "dde8121ec352",
+      "signals": [
+        "advanced_cli",
+        "cache_ci",
+        "cache_root_scripts",
+        "run_config",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "zhcndoc/viteplus",
+      "commit": "81e40cc36985d328459ce1f44ae0983acc9a6e1e",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "816f5e10707d",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "zintljs/zintl",
+      "commit": "f2c7942c8330587a9a9d35e63900722b7baac733",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "2d847db0500b",
+      "signals": [
+        "advanced_cli",
+        "cache_opt_out",
+        "run_config",
+        "run_tasks",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "zotero-chinese/website",
+      "commit": "667d7c5557f257d5b9ea3d787c9ad9128e13652a",
+      "stars": 42,
+      "script_hash": "8a3caec5b181",
+      "signals": [
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "zuiidea/antd-admin",
+      "commit": "9d4cd1da6579b5235d0e7c4e0334b2cac56b32d9",
+      "stars": 9772,
+      "monorepo": true,
+      "script_hash": "e882eddbbda9"
+    },
+    {
+      "repo": "zxch3n/premark",
+      "commit": "772eed9ef8d4f413613f1c36eb3c25e20fc1ddf7",
+      "stars": 2,
+      "monorepo": true,
+      "script_hash": "bbfe2f140cd1",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    },
+    {
+      "repo": "zyyzz3251/cs",
+      "commit": "6250abbaba2c3667a0f990ed2737aa3142499155",
+      "stars": 0,
+      "monorepo": true,
+      "script_hash": "24fbd6226898",
+      "signals": [
+        "advanced_cli",
+        "simple_cli"
+      ]
+    }
+  ]
+}

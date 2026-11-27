@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Vite+
+        uses: voidzero-dev/setup-vp@v1.22.0
+        with:
+          node-version: "24"
+          cache: true
+          run-install: false
+
+      - name: Install dependencies
+        run: vp install --frozen-lockfile
+
+      - name: Check formatting and lint
+        run: vp check scripts/ src/ vite.config.ts void.config.ts
+
+      - name: Typecheck
+        run: vpx -p typescript@latest -c "tsc --noEmit"
+
+      - name: Verify offline analysis
+        run: vp run analyze
+
+      - name: Build site
+        run: vp build

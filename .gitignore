@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.void/
+.void-wrangler.jsonc
+wrangler.jsonc
+data/repo_files.json
+data/analysis.json
+data/global_counts.json
+data/render_data.json
+__pycache__/
+*.pyc
+.DS_Store

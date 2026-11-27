@@ -1,0 +1,25 @@
+{
+  "name": "vite-task-usages",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "fetch": "vpx ./scripts/fetch.ts",
+    "analyze": "vpx ./scripts/analyze.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "vite-plus": "^1.8.0",
+    "void": "1.12.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    }
+  }
+}

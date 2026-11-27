@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "name": "vite-task-usages"
+  },
+  "resolved": {
+    "name": "vite-task-usages",
+    "account_id": "8b1d518a7e300f8df0e00de70e737de3"
+  },
+  "text": "{\n  \"name\": \"vite-task-usages\",\n  \"account_id\": \"8b1d518a7e300f8df0e00de70e737de3\"\n}\n"
+}

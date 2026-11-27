@@ -1,0 +1,11 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+  better-sqlite3: false
+minimumReleaseAgeExclude:
+  - '@void/deploy-cloudflare@1.12.2'
+  - '@void/deploy-core@1.12.2'
+  - '@void/edge@1.12.2'
+  - '@void/isr@1.12.2'
+  - '@void/platform@1.12.2'
+  - void@1.12.2

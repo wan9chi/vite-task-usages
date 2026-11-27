@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite Task Adoption in Vite+ Projects</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <div class="title-group">
+          <h1 class="heading">Vite Task Adoption in <code>vite-plus</code> Projects</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="segmented" role="tablist" aria-label="Package scope">
+            <button class="seg-btn active" role="tab" aria-selected="true" data-scope="all">
+              All Packages
+            </button>
+            <button class="seg-btn" role="tab" aria-selected="false" data-scope="monorepos">
+              Monorepos
+            </button>
+            <button class="seg-btn" role="tab" aria-selected="false" data-scope="single">
+              Single Packages
+            </button>
+          </div>
+          <button
+            class="theme-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle color theme"
+            title="Toggle light/dark theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="card main-box" aria-label="Capability tier distribution">
+        <div class="pie-stage" id="pie-stage">
+          <svg
+            class="pie-svg"
+            id="pie-svg"
+            viewBox="0 0 280 280"
+            role="img"
+            aria-label="Vite Task capability tier pie chart among vite-plus projects"
+          ></svg>
+          <div class="tooltip" id="tooltip"></div>
+        </div>
+        <div class="legend-col" id="legend-col" role="listbox" aria-label="Capability categories"></div>
+      </section>
+
+      <section class="kpi-row" aria-label="Summary metrics">
+        <div class="card kpi">
+          <div class="kpi-label"><code>vite-plus</code> Repos in Scope</div>
+          <div class="kpi-val" id="kpi-n">—</div>
+        </div>
+        <div class="card kpi">
+          <div class="kpi-label">Uses Any Vite Task</div>
+          <div class="kpi-val" id="kpi-any" style="color: var(--chart-1)">—</div>
+        </div>
+        <div class="card kpi">
+          <div class="kpi-label">Task Caching ON</div>
+          <div class="kpi-val" id="kpi-cache" style="color: var(--chart-2)">—</div>
+        </div>
+      </section>
+
+      <section class="card repos-panel" aria-label="Top starred repositories in selected category">
+        <div class="repos-head">
+          <div class="repos-title-wrap">
+            <span class="swatch" id="repos-swatch"></span>
+            <h2 class="repos-title" id="repos-title">Top Starred Repositories</h2>
+            <span class="repos-meta" id="repos-meta"></span>
+          </div>
+        </div>
+        <ul class="repos-list" id="repos-list"></ul>
+      </section>
+
+      <footer class="footer">
+        <span id="footer-snapshot"></span>
+        <span class="footer-sep">·</span>
+        <span>Percentages are shares of deduplicated OSS repos depending on <code>vite-plus</code></span>
+        <span class="footer-sep">·</span>
+        <a id="footer-repo" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep">·</span>
+        <a id="footer-methodology" href="#" target="_blank" rel="noopener noreferrer">Methodology</a>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
