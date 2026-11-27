@@ -101,6 +101,7 @@ function toTopRepos(group: SampledRepoEntry[]): TopRepoItem[] {
       repo: r.repo,
       commit: r.commit,
       stars: r.stars,
+      ...(r.evidence ? { evidence: r.evidence } : {}),
     }));
 }
 

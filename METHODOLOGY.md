@@ -96,7 +96,7 @@ All percentages shown on the page are **shares of deduplicated external OSS repo
 
 - **Signed data commits:** Manual GitHub Actions refreshes ([`.github/workflows/refresh-data.yml`](./.github/workflows/refresh-data.yml)) commit `data/sampled_repos.json` through GitHub's GraphQL `createCommitOnBranch` mutation so GitHub cryptographically signs every data snapshot (`Verified` badge).
 - **Zero stale derived files:** Render data (counts, percentages, tier breakdowns, and top-10 starred repositories per slice) is computed at build time from `data/sampled_repos.json` via `vite.config.ts` (`virtual:render-data`).
-- **Commit-pinned verification:** Every repository entry in `data/sampled_repos.json` and every Top Starred link on the page points directly to `https://github.com/<owner>/<repo>/tree/<commit>`.
+- **Commit-pinned verification:** Every repository entry in `data/sampled_repos.json` records an `evidence` location (`<file>#L<line>`) pointing to the exact config, script, workflow, or dependency line proving its classification, and every Top Starred link on the page resolves to `https://github.com/<owner>/<repo>/blob/<commit>/<file>#L<line>`.
 
 ---
 

@@ -23,6 +23,7 @@ export interface SampledRepoEntry {
   monorepo?: true;
   script_hash?: string;
   signals?: Signal[];
+  evidence?: string;
 }
 
 export interface SampledReposData {
@@ -45,6 +46,7 @@ export interface TopRepoItem {
   repo: string;
   commit: string;
   stars: number;
+  evidence?: string;
 }
 
 export interface CategorySlice {

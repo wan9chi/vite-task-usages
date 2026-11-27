@@ -84,6 +84,20 @@ function formatStars(stars: number): string {
   return stars.toLocaleString();
 }
 
+function buildRepoPermalink(repo: string, commit: string, evidence?: string): string {
+  if (evidence) {
+    const hashIdx = evidence.indexOf("#");
+    const filePath = hashIdx === -1 ? evidence : evidence.slice(0, hashIdx);
+    const fragment = hashIdx === -1 ? "" : evidence.slice(hashIdx);
+    const encodedPath = filePath
+      .split("/")
+      .map((seg) => encodeURIComponent(seg))
+      .join("/");
+    return `https://github.com/${encodeURI(repo)}/blob/${encodeURIComponent(commit)}/${encodedPath}${fragment}`;
+  }
+  return `https://github.com/${encodeURI(repo)}/tree/${encodeURIComponent(commit)}`;
+}
+
 function escapeHtml(text: string): string {
   return text
     .replaceAll("&", "&amp;")
@@ -238,11 +252,12 @@ function renderTopRepos(scope: ScopeRenderData): void {
 
   slice.topRepos.forEach((item, idx) => {
     const li = document.createElement("li");
-    const url = `https://github.com/${encodeURI(item.repo)}/tree/${encodeURIComponent(item.commit)}`;
+    const url = buildRepoPermalink(item.repo, item.commit, item.evidence);
     const shortSha = item.commit.slice(0, 7);
+    const proof = item.evidence ? ` · ${item.evidence}` : "";
 
     li.innerHTML = `
-      <a class="repo-row" href="${url}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(item.repo)} @ ${escapeHtml(shortSha)} (${item.stars.toLocaleString()} stars)">
+      <a class="repo-row" href="${url}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(item.repo)}${escapeHtml(proof)} @ ${escapeHtml(shortSha)} (${item.stars.toLocaleString()} stars)">
         <span class="repo-rank">${idx + 1}</span>
         <span class="repo-name">${escapeHtml(item.repo)}</span>
         <span class="repo-stars">★ ${formatStars(item.stars)}</span>
