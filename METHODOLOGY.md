@@ -17,9 +17,9 @@ Private repos and forks are skipped.
 
 For each candidate repo, we fetch files from its default branch `HEAD` via GitHub GraphQL (and record the commit SHA):
 
-- Root and matched nested `package.json`, `pnpm-workspace.yaml`, `vite.config.{ts,mts,js,mjs,cts,cjs}`, `Makefile`, `justfile`
+- Root `package.json`, `pnpm-workspace.yaml`, `vite.config.{ts,mts,js,mjs,cts,cjs}`, `Makefile`, `justfile`, plus `package.json` and `vite.config.{ts,mts,js,mjs}` in up to 4 nested directories matched by Code Search
 - `.github/workflows/*`
-- `package.json` and `vite.config.{ts,mts,js}` for up to 8 subpackages under `packages/` and `apps/`
+- `package.json` and `vite.config.{ts,mts,js}` for the first 8 subdirectories under `packages/` and `apps/` (to keep GraphQL queries bounded)
 
 README files are excluded so documentation examples don't inflate usage.
 
@@ -52,4 +52,7 @@ Each repo is placed in one tier (highest match wins, summing to 100%):
 
 - Every entry in [`data/sampled_repos.json`](./data/sampled_repos.json) stores the exact `commit` SHA and an `evidence` (`<file>#L<line>`) pointer used for the repo links on the page.
 - Data snapshots are fetched in GitHub Actions and committed via GitHub's `createCommitOnBranch` API (GitHub-signed).
-- **Caveats:** GitHub Code Search only indexes default branches, caps each query at 1,000 results, and ranks by relevance; `vite.config.*` files are statically parsed (not executed); monorepo inspection checks at most 8 subpackages.
+- **Caveats:**
+  - GitHub Code Search only indexes default branches, caps each query at 1,000 results, and ranks by relevance.
+  - `vite.config.*` files are statically parsed, not executed.
+  - For monorepos, only the first 8 subdirectories under `packages/` and `apps/` are fetched (on top of root files, `.github/workflows/*`, and up to 4 nested directories matched by Code Search). If a large monorepo only configures Vite Task in a 9th+ subpackage and nowhere else, we miss it.

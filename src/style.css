@@ -639,27 +639,39 @@ body {
     align-items: center;
     gap: 10px 8px;
   }
+  .title-group {
+    grid-row: 1;
+    grid-column: 1;
+    min-width: 0;
+  }
   .heading {
-    font-size: 16px;
+    font-size: clamp(14px, 3.85vw, 16px);
+    line-height: 1.25;
   }
   .topbar-actions {
     display: contents;
   }
   .topbar-icons {
+    grid-row: 1;
+    grid-column: 2;
     justify-self: end;
   }
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
   .segmented {
+    grid-row: 2;
     grid-column: 1 / -1;
+    min-width: 0;
     width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
   }
   .seg-btn {
-    padding: 6px 6px;
+    flex: 1 1 auto;
+    padding: 6px 8px;
     font-size: 12px;
     text-align: center;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
   .main-box {
     grid-template-columns: 1fr;
