@@ -46,6 +46,7 @@ const reposSwatch = document.getElementById("repos-swatch") as HTMLSpanElement;
 const reposTitle = document.getElementById("repos-title") as HTMLHeadingElement;
 const reposMeta = document.getElementById("repos-meta") as HTMLSpanElement;
 const reposList = document.getElementById("repos-list") as HTMLUListElement;
+const subtitleTotal = document.getElementById("subtitle-total") as HTMLSpanElement;
 const subtitleDate = document.getElementById("subtitle-date") as HTMLSpanElement;
 const headerRepo = document.getElementById("header-repo") as HTMLAnchorElement;
 const subtitleMethodology = document.getElementById("subtitle-methodology") as HTMLAnchorElement;
@@ -367,6 +368,7 @@ themeToggle.addEventListener("click", () => {
 });
 
 // Header metadata & permalinks
+subtitleTotal.textContent = renderData.deduplicatedCount.toLocaleString();
 subtitleDate.textContent = renderData.collectedAt.slice(0, 10);
 headerRepo.href = renderData.repoUrl;
 subtitleMethodology.href = renderData.methodologyUrl;
