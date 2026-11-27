@@ -97,8 +97,8 @@ const ROOT_FILE_FIELDS: ReadonlyArray<readonly [string, string]> = [
 
 function getPagesPerStratum(): number {
   const raw = process.env.PAGES_PER_STRATUM;
-  const parsed = raw ? Number.parseInt(raw, 10) : 8;
-  if (Number.isNaN(parsed)) return 8;
+  const parsed = raw ? Number.parseInt(raw, 10) : 5;
+  if (Number.isNaN(parsed)) return 5;
   return Math.max(1, Math.min(10, parsed));
 }
 
@@ -121,7 +121,7 @@ async function ensureCodeSearchBudget(minRemaining = 2): Promise<void> {
   }
 }
 
-async function ghApiJson<T>(endpoint: string, maxRetries = 5): Promise<T> {
+async function ghApiJson<T>(endpoint: string, maxRetries = 8): Promise<T> {
   for (let attempt = 0; attempt < maxRetries; attempt++) {
     const res = runGh(["api", endpoint]);
     if (res.status === 0) {
@@ -134,14 +134,19 @@ async function ghApiJson<T>(endpoint: string, maxRetries = 5): Promise<T> {
       stderr.toLowerCase().includes("rate limit")
     ) {
       const rl = runGh(["api", "rate_limit", "--jq", ".resources.code_search"]);
-      let wait = 20;
+      let wait = Math.min(120, 20 * (attempt + 1));
       if (rl.status === 0) {
         const info = JSON.parse(rl.stdout) as RateLimitInfo;
+        const rem = info.remaining ?? 0;
         const reset = info.reset ?? 0;
         const now = Math.floor(Date.now() / 1000);
-        wait = Math.max(5, Math.min(70, reset - now + 3));
+        if (rem === 0) {
+          wait = Math.max(5, Math.min(70, reset - now + 3));
+        }
       }
-      console.error(`  [rate limit] waiting ${wait}s (attempt ${attempt + 1})...`);
+      console.error(
+        `  [rate limit] waiting ${wait}s (attempt ${attempt + 1}/${maxRetries}): ${stderr.slice(0, 180)}`,
+      );
       await sleep(wait * 1000);
     } else {
       console.error(`  [error] ${stderr}`);
@@ -212,7 +217,8 @@ async function discoverRepos(pagesPerStratum: number): Promise<DiscoveredRepo[]>
       if (items.length < 100) {
         break;
       }
-      await sleep(1500);
+      // Stay cleanly below GitHub's 10 req/min Code Search limit to avoid secondary rate limits
+      await sleep(7000);
     }
   }
 

@@ -6,7 +6,7 @@ on:
       pages_per_stratum:
         description: Code Search pages to fetch per size stratum (1-10)
         required: false
-        default: "8"
+        default: "5"
         type: string
 
 concurrency:
@@ -38,7 +38,7 @@ jobs:
       - name: Fetch and classify repositories
         env:
           GH_TOKEN: ${{ secrets.GH_FETCH_TOKEN || github.token }}
-          PAGES_PER_STRATUM: ${{ inputs.pages_per_stratum || '8' }}
+          PAGES_PER_STRATUM: ${{ inputs.pages_per_stratum || '5' }}
         run: vp run fetch
 
       - name: Run offline analysis verification

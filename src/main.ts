@@ -46,7 +46,7 @@ const reposTitle = document.getElementById("repos-title") as HTMLHeadingElement;
 const reposMeta = document.getElementById("repos-meta") as HTMLSpanElement;
 const reposList = document.getElementById("repos-list") as HTMLUListElement;
 const footerSnapshot = document.getElementById("footer-snapshot") as HTMLSpanElement;
-const footerRepo = document.getElementById("footer-repo") as HTMLAnchorElement;
+const headerRepo = document.getElementById("header-repo") as HTMLAnchorElement;
 const footerMethodology = document.getElementById("footer-methodology") as HTMLAnchorElement;
 const themeToggle = document.getElementById("theme-toggle") as HTMLButtonElement;
 
@@ -352,7 +352,7 @@ themeToggle.addEventListener("click", () => {
 // Footer metadata & permalinks
 const snapshotDate = renderData.collectedAt.slice(0, 10);
 footerSnapshot.textContent = `Snapshot ${snapshotDate} · n = ${renderData.deduplicatedCount.toLocaleString()}`;
-footerRepo.href = renderData.repoUrl;
+headerRepo.href = renderData.repoUrl;
 footerMethodology.href = renderData.methodologyUrl;
 
 // Initial render
