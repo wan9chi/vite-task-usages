@@ -52,11 +52,52 @@ const headerRepo = document.getElementById("header-repo") as HTMLAnchorElement;
 const subtitleMethodology = document.getElementById("subtitle-methodology") as HTMLAnchorElement;
 const themeToggle = document.getElementById("theme-toggle") as HTMLButtonElement;
 
-let currentScopeKey: ScopeKey = "all";
-let selectedCategoryId: CategoryId = "caching";
+const DEFAULT_SCOPE: ScopeKey = "all";
+const DEFAULT_CATEGORY: CategoryId = "caching";
+
+function isScopeKey(value: string | null): value is ScopeKey {
+  return value !== null && Object.hasOwn(renderData.scopes, value);
+}
+
+function isCategoryId(value: string | null): value is CategoryId {
+  return value !== null && Object.hasOwn(SLICE_STYLES, value);
+}
+
+function readSelectionFromUrl(): { scope: ScopeKey; category: CategoryId } {
+  const params = new URLSearchParams(window.location.search);
+  const rawScope = params.get("scope");
+  const rawUsage = params.get("usage");
+  return {
+    scope: isScopeKey(rawScope) ? rawScope : DEFAULT_SCOPE,
+    category: isCategoryId(rawUsage) ? rawUsage : DEFAULT_CATEGORY,
+  };
+}
+
+function writeSelectionToUrl(scope: ScopeKey, category: CategoryId): void {
+  const url = new URL(window.location.href);
+  if (scope === DEFAULT_SCOPE) {
+    url.searchParams.delete("scope");
+  } else {
+    url.searchParams.set("scope", scope);
+  }
+  if (category === DEFAULT_CATEGORY) {
+    url.searchParams.delete("usage");
+  } else {
+    url.searchParams.set("usage", category);
+  }
+  const nextUrl = `${url.pathname}${url.search}${url.hash}`;
+  const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  if (nextUrl !== currentUrl) {
+    window.history.replaceState(null, "", nextUrl);
+  }
+}
+
+const initialSelection = readSelectionFromUrl();
+let currentScopeKey: ScopeKey = initialSelection.scope;
+let selectedCategoryId: CategoryId = initialSelection.category;
 let hoveredCategoryId: CategoryId | null = null;
-let currentFractions: number[] = renderData.scopes.all.slices.map(
-  (s) => s.count / Math.max(1, renderData.scopes.all.n),
+let currentFractions: number[] = renderData.scopes[currentScopeKey].slices.map(
+  (s) => s.count / Math.max(1, renderData.scopes[currentScopeKey].n),
 );
 let animFrame: number | null = null;
 
@@ -227,11 +268,14 @@ function setHovered(id: CategoryId | null): void {
   applyVisualState(renderData.scopes[currentScopeKey]);
 }
 
-function selectCategory(id: CategoryId): void {
+function selectCategory(id: CategoryId, updateUrl = true): void {
   selectedCategoryId = id;
   const scope = renderData.scopes[currentScopeKey];
   applyVisualState(scope);
   renderTopRepos(scope);
+  if (updateUrl) {
+    writeSelectionToUrl(currentScopeKey, selectedCategoryId);
+  }
 }
 
 function renderTopRepos(scope: ScopeRenderData): void {
@@ -306,9 +350,12 @@ function renderLegendAndKpis(scope: ScopeRenderData): void {
   });
 }
 
-function switchScope(scopeKey: ScopeKey, animate = true): void {
+function switchScope(scopeKey: ScopeKey, animate = true, updateUrl = true): void {
   currentScopeKey = scopeKey;
   hoveredCategoryId = null;
+  if (updateUrl) {
+    writeSelectionToUrl(currentScopeKey, selectedCategoryId);
+  }
   const scope = renderData.scopes[scopeKey];
   const targetFractions = scope.slices.map((s) => s.count / Math.max(1, scope.n));
 
@@ -373,5 +420,18 @@ subtitleDate.textContent = renderData.collectedAt.slice(0, 10);
 headerRepo.href = renderData.repoUrl;
 subtitleMethodology.href = renderData.methodologyUrl;
 
+// Sync selection on browser history navigation
+window.addEventListener("popstate", () => {
+  const { scope, category } = readSelectionFromUrl();
+  selectedCategoryId = category;
+  if (scope !== currentScopeKey) {
+    switchScope(scope, true, false);
+  } else {
+    const scopeData = renderData.scopes[currentScopeKey];
+    applyVisualState(scopeData);
+    renderTopRepos(scopeData);
+  }
+});
+
 // Initial render
-switchScope("all", false);
+switchScope(currentScopeKey, false, false);
